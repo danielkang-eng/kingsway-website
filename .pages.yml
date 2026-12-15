@@ -34,6 +34,14 @@ components:
     pattern:
       regex: '^[a-z0-9-]*$'
       message: Use lower case letters, numbers and dashes only
+  head_align:
+    type: select
+    label: Heading alignment
+    default: left
+    options:
+      values:
+        - { value: left, label: Left }
+        - { value: center, label: Centred }
   background:
     type: select
     label: Background colour
@@ -89,6 +97,11 @@ components:
         - { value: walk, label: Door }
         - { value: chat, label: Chat }
         - { value: users, label: People }
+        - { value: cross, label: Cross }
+        - { value: compass, label: Compass }
+        - { value: gift, label: Gift }
+        - { value: globe, label: Globe }
+        - { value: music, label: Music }
         - { value: play, label: Play }
         - { value: youtube, label: YouTube }
         - { value: spotify, label: Spotify }
@@ -117,6 +130,7 @@ components:
         default: tall
         options:
           values:
+            - { value: full, label: Full screen, with a scroll-down arrow }
             - { value: tall, label: Tall }
             - { value: short, label: Short }
       - { name: label, component: label }
@@ -247,6 +261,7 @@ components:
       - { name: label, component: label }
       - { name: heading, component: heading }
       - { name: intro, component: intro }
+      - { name: align, component: head_align }
       - name: columns
         type: select
         label: Cards per row
@@ -260,6 +275,7 @@ components:
         options:
           values:
             - { value: photo, label: With photos }
+            - { value: overlay, label: Words on the photo }
             - { value: plain, label: Coloured panels }
             - { value: outline, label: Outlined, title only }
       - name: items
@@ -271,6 +287,7 @@ components:
           - { name: text, type: rich-text, label: Text }
           - { name: image, type: image, label: Photo }
           - { name: image_alt, component: image_alt }
+          - { name: icon, component: icon, description: Optional. Shown on coloured panel and outlined cards. }
           - { name: link, component: link }
           - { name: link_label, type: string, label: Link text, description: 'For example "Find out more".' }
           - { name: example, type: boolean, label: Show an "Example" tag, description: Turn off once you've written the real content. }
@@ -376,6 +393,7 @@ components:
           values:
             - { value: list, label: List beside the heading }
             - { value: grid, label: Grid of tiles under the heading }
+      - { name: align, component: head_align, description: For the grid layout. }
       - name: links
         type: object
         list: true
@@ -388,18 +406,60 @@ components:
       - { name: background, component: background, default: white }
       - { name: anchor, component: anchor }
 
-  steps_block:
-    label: Steps
+  tiles_block:
+    label: Big photo tiles
     type: object
     fields:
       - { name: label, component: label }
       - { name: heading, component: heading }
       - { name: intro, component: intro }
+      - name: items
+        type: object
+        list: true
+        label: Tiles
+        description: Two or three tiles work best. They sit side by side across the whole width of the page.
+        fields:
+          - { name: use_service_time, type: boolean, label: Show the Sunday service time, description: Uses the first service in Site settings as the title and place. }
+          - { name: title, type: string, label: Title }
+          - { name: subtitle, type: string, label: Small line above the title }
+          - { name: text, type: string, label: Text }
+          - { name: image, type: image, label: Photo }
+          - { name: image_alt, component: image_alt }
+          - { name: image_position, component: image_position }
+          - { name: link, component: link }
+          - { name: link_label, type: string, label: Link text }
+      - name: height
+        type: select
+        label: Height
+        default: normal
+        options:
+          values:
+            - { value: normal, label: Normal }
+            - { value: tall, label: Tall }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  steps_block:
+    label: Steps or icon points
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: align, component: head_align }
+      - name: layout
+        type: select
+        label: Layout
+        default: row
+        options:
+          values:
+            - { value: row, label: Steps in a row, joined by a line }
+            - { value: grid, label: Grid of icon points }
       - name: steps
         type: object
         list: true
         label: Steps
-        description: Three to five steps work best.
+        description: Three to five steps work best in a row. A grid can hold more.
         fields:
           - { name: icon, component: icon }
           - { name: title, type: string, label: Title }
@@ -415,6 +475,15 @@ components:
       - { name: label, component: label }
       - { name: heading, component: heading }
       - { name: intro, component: intro }
+      - { name: align, component: head_align }
+      - name: layout
+        type: select
+        label: Layout
+        default: list
+        options:
+          values:
+            - { value: list, label: List }
+            - { value: cards, label: Photo cards }
       - { name: limit, type: number, label: How many to show, description: Leave empty to show all upcoming events. }
       - { name: hide_when_empty, type: boolean, label: Hide this section when there are no events }
       - { name: empty_text, type: string, label: Text when there are no events }
@@ -438,6 +507,14 @@ components:
     label: Location and map
     type: object
     fields:
+      - name: layout
+        type: select
+        label: Layout
+        default: standard
+        options:
+          values:
+            - { value: standard, label: Text beside a parking map or map }
+            - { value: band, label: Full-width dark panel beside a big map }
       - { name: label, component: label }
       - { name: heading, component: heading }
       - { name: intro, component: intro }
@@ -445,7 +522,8 @@ components:
       - { name: image, type: image, label: Picture, description: 'Optional, e.g. a parking map.' }
       - { name: image_alt, component: image_alt }
       - { name: caption, type: string, label: Picture caption }
-      - { name: show_map, type: boolean, label: Show a Google map, default: true }
+      - { name: show_map, type: boolean, label: Show a Google map, default: true, description: The full-width layout always shows the map. }
+      - { name: buttons, component: button, list: true, label: Extra buttons, description: For the full-width layout. A "Get directions" button is always included. }
       - { name: background, component: background, default: white }
       - { name: anchor, component: anchor }
 
@@ -456,7 +534,9 @@ components:
       - { name: label, component: label }
       - { name: heading, component: heading }
       - { name: intro, component: intro }
-      - { name: url, type: string, label: YouTube link, description: 'Paste a video, playlist or channel link. A channel link like https://www.youtube.com/channel/.../live shows the livestream.' }
+      - { name: align, component: head_align }
+      - { name: url, type: string, label: YouTube link, description: 'Paste a video or playlist link. A channel link ending in /videos shows your latest services, and one ending in /live shows the livestream.' }
+      - { name: buttons, component: button, list: true, label: Buttons }
       - { name: background, component: background, default: white }
       - { name: anchor, component: anchor }
 
@@ -506,6 +586,7 @@ content:
           - { name: details, component: details_block }
           - { name: links, component: links_block }
           - { name: steps, component: steps_block }
+          - { name: tiles, component: tiles_block }
           - { name: events, component: events_block }
           - { name: contact_form, component: contact_form_block }
           - { name: location, component: location_block }

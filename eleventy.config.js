@@ -57,6 +57,8 @@ export default function (eleventyConfig) {
     const u = String(url || "");
     let m = u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/);
     if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`;
+    m = u.match(/channel\/UC([\w-]+)\/(videos|uploads|featured)/);
+    if (m) return `https://www.youtube-nocookie.com/embed/videoseries?list=UU${m[1]}`;
     m = u.match(/channel\/(UC[\w-]+)/);
     if (m) return `https://www.youtube.com/embed/live_stream?channel=${m[1]}`;
     m = u.match(/list=([\w-]+)/);

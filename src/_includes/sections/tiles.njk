@@ -1,0 +1,22 @@
+{#- PHOTO TILES: two or three big photos side by side, edge to edge, with words on top. A tile can show the Sunday service time from Site settings. -#}
+{%- set sv = site.services[0] if (site.services and site.services.length) else null -%}
+{%- set count = s.items.length if (s.items and s.items.length < 3) else 3 -%}
+<section class="tiles-sec bg-{{ s.background or 'white' }}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  {%- if s.label or s.heading or s.intro %}<div class="wrap tiles-head">{{ head(s) }}</div>{% endif %}
+  <ul class="tiles tiles-{{ count }}{% if s.height == 'tall' %} tiles-tall{% endif %}">
+    {%- for t in s.items %}
+    {%- set ttitle = (sv.day + " at " + sv.time) if (t.use_service_time and sv) else t.title -%}
+    {%- set tsub = t.subtitle or (sv.place if (t.use_service_time and sv) else "") -%}
+    <li class="tile">
+      {%- if t.image %}<img src="{{ t.image }}" alt="{{ t.image_alt or '' }}" loading="lazy" style="object-position: {{ t.image_position or 'center' }}">{% endif %}
+      <div class="tile-shade" aria-hidden="true"></div>
+      <div class="tile-body">
+        {%- if tsub %}<p class="tile-sub">{{ tsub }}</p>{% endif %}
+        <h3>{% if t.link %}<a href="{{ t.link }}"{% if t.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ ttitle }}</a>{% else %}{{ ttitle }}{% endif %}</h3>
+        {%- if t.text %}<p class="tile-text">{{ t.text }}</p>{% endif %}
+        {%- if t.link %}<span class="tile-link" aria-hidden="true">{{ t.link_label or "Find out more" }} {{ icon("arrow") }}</span>{% endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

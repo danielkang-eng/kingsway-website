@@ -1,8 +1,9 @@
-{#- STEPS: a short sequence, for example what happens when you arrive on Sunday -#}
+{#- STEPS: a short sequence with icons (layout "row"), or a grid of icon points (layout "grid") -#}
+{%- set grid = s.layout == "grid" -%}
 <section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <div class="wrap">
     {{ head(s) }}
-    <ol class="steps">
+    <{{ "ul" if grid else "ol" }} class="steps{% if grid %} steps-grid{% endif %}">
       {%- for st in s.steps %}
       <li class="step">
         <span class="step-icon">{{ icon(st.icon or "arrow") }}</span>
@@ -10,7 +11,7 @@
         {%- if st.text %}<div class="step-text">{{ st.text | md | safe }}</div>{% endif %}
       </li>
       {%- endfor %}
-    </ol>
-    {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    </{{ "ul" if grid else "ol" }}>
+    {{ buttons(s.buttons, ("center-btns" if s.align == "center" else "") + (" on-dark" if dark else "")) }}
   </div>
 </section>

@@ -1,17 +1,18 @@
-{#- EVENTS: upcoming events from the Events list. Past events drop off automatically. -#}
+{#- EVENTS: upcoming events from the Events list, as a list or as photo cards. Past events drop off automatically. -#}
 {%- set list = collections.events | upcoming -%}
 {%- if s.limit %}{% set list = list.slice(0, s.limit) %}{% endif -%}
+{%- set asCards = s.layout == "cards" -%}
 {%- if list.length or not s.hide_when_empty %}
 <section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <div class="wrap">
     {{ head(s) }}
     {%- if list.length %}
-    <ul class="events" data-events>
-      {%- for ev in list %}{% include "partials/event-card.njk" %}{% endfor %}
+    <ul class="{{ 'event-cards' if asCards else 'events' }}" data-events>
+      {%- for ev in list %}{% if asCards %}{% include "partials/event-tile.njk" %}{% else %}{% include "partials/event-card.njk" %}{% endif %}{% endfor %}
     </ul>
     {%- endif %}
-    <p class="events-empty"{% if list.length %} hidden{% endif %}>{{ s.empty_text or "Nothing's listed right now. Check back soon." }}</p>
-    {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    <p class="events-empty{% if s.align == 'center' %} center{% endif %}"{% if list.length %} hidden{% endif %}>{{ s.empty_text or "Nothing's listed right now. Check back soon." }}</p>
+    {{ buttons(s.buttons, ("center-btns" if s.align == "center" else "") + (" on-dark" if dark else "")) }}
   </div>
 </section>
 {%- endif %}

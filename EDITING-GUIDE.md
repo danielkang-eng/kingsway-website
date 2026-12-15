@@ -90,23 +90,26 @@ The kinds of section:
 
 | Section | Good for |
 | --- | --- |
-| Banner (top of page) | The first thing on every page. Full-width photo, text beside an arched photo, or a plain colour band |
+| Banner (top of page) | The first thing on every page. Full-width photo (tall, short or full screen with a scroll-down arrow), text beside an arched photo, or a plain colour band. Over a full-width photo, the menu turns see-through and goes white when you scroll |
 | Service times and location | Sunday time and address, read from Site settings, plus extra items like kids or livestream |
 | Text | Headings and paragraphs |
 | Text and photo | Text beside a photo, in an arch (like the logo window) or a rectangle |
 | Text and four photos (window) | Four photos arranged like the panes of the Kingsway window |
-| Cards | A row of two to four cards, with or without photos |
+| Cards | A row of two to four cards: with photos, with words on the photo, as coloured panels, or outlined. Cards can have an icon |
 | People | Pastors, staff or leaders with photo, role and bio |
 | Big statement | One large line, like the vision or a Bible verse |
 | Call to action band | A heading with buttons, often at the bottom of a page |
 | Questions / fold-out sections | FAQs, or long text like the Statement of Beliefs |
 | Text and details card | Bank details with copy buttons |
 | Link buttons with icons | Spotify, Apple Podcasts and YouTube as a list, or the "Keep exploring" grid of tiles on the home page |
-| Steps | A short sequence, like "Your first Sunday, step by step" on the Sundays page |
-| Upcoming events | Lists events. Past events disappear on their own |
+| Steps or icon points | A short sequence in a row, like "Your first Sunday, step by step", or a grid of icon points, like "What happens on a Sunday?" |
+| Big photo tiles | Two or three large photos side by side across the whole page, with words on top. A tile can show the Sunday service time from Site settings |
+| Upcoming events | Lists events, as a list or as photo cards. Events without a photo get a branded panel. Past events disappear on their own |
 | Contact form | The message form |
-| Location and map | Address, parking notes, a parking map and a Google map |
-| YouTube video | A video, playlist or the livestream |
+| Location and map | Address, parking notes, a parking map and a Google map. The full-width layout puts a dark panel with your times and address beside a big map |
+| YouTube video | A video or playlist. A channel link ending in `/videos` shows your latest services, and one ending in `/live` shows the livestream |
+
+Most sections also have **Heading alignment**, to centre the heading.
 
 ### Common jobs
 

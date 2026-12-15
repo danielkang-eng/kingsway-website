@@ -1,4 +1,4 @@
-{#- CARDS: a row of cards, with or without photos -#}
+{#- CARDS: a row of cards. Styles: photo (photo on top), overlay (words on the photo), plain (coloured panels), outline (title only) -#}
 {%- set cstyle = s.style or "photo" -%}
 <section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <div class="wrap">
@@ -6,15 +6,28 @@
     <ul class="cards cols-{{ s.columns or 3 }} cards-{{ cstyle }}">
       {%- for c in s.items %}
       <li class="card"{% if c.anchor %} id="{{ c.anchor }}"{% endif %}>
+        {%- if cstyle == "overlay" %}
+        <div class="card-img">{% if c.image %}<img src="{{ c.image }}" alt="{{ c.image_alt or '' }}" loading="lazy">{% endif %}</div>
+        <div class="card-overlay">
+          <div class="card-top">
+            {%- if c.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
+            <h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+            {%- if c.link %}<span class="card-go" aria-hidden="true">{{ icon("arrow") }}</span>{% endif %}
+          </div>
+          {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
+        </div>
+        {%- else %}
         {%- if c.image and cstyle == "photo" %}
         <div class="card-img"><img src="{{ c.image }}" alt="{{ c.image_alt or '' }}" loading="lazy"></div>
         {%- endif %}
-        <div class="card-body">
+        <div class="card-body{% if c.icon %} has-icon{% endif %}">
+          {%- if c.icon %}<span class="card-icon">{{ icon(c.icon) }}</span>{% endif %}
           {%- if c.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
           {%- if c.title %}<h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>{% endif %}
           {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
           {%- if c.link %}<span class="link-arrow" aria-hidden="true">{{ c.link_label or "Find out more" }} {{ icon("arrow") }}</span>{% endif %}
         </div>
+        {%- endif %}
       </li>
       {%- endfor %}
     </ul>

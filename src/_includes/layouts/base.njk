@@ -26,7 +26,9 @@
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Church","name":{{ site.name | dump | safe }},"url":{{ site.url | dump | safe }},"email":{{ site.email | dump | safe }},"address":{"@type":"PostalAddress","streetAddress":{{ (site.address.venue + ", " + site.address.street) | dump | safe }},"addressLocality":"Ermington","addressRegion":"NSW","postalCode":"2115","addressCountry":"AU"}}</script>
 </head>
-<body class="page-{{ slug or 'other' }}">
+{%- set first = sections[0] if (sections and sections.length) else null -%}
+{%- set photoHero = first and first.type == "hero" and (first.style or "photo") == "photo" and first.image -%}
+<body class="page-{{ slug or 'other' }}{% if photoHero %} has-photo-hero{% endif %}">
   <a class="skip" href="#main">Skip to content</a>
 
   {%- if site.announcement and site.announcement.show %}

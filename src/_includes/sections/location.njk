@@ -1,4 +1,34 @@
-{#- LOCATION: address, map and parking notes. The map uses the address in Site settings. -#}
+{#- LOCATION: address, map and parking notes. The address and times come from Site settings.
+    Layout "standard" sits in the page; layout "band" is a full-width dark panel beside a large map. -#}
+{%- set mapSrc = "https://www.google.com/maps?q=" + (site.address.map_embed_query | urlencode) + "&output=embed" -%}
+{%- if s.layout == "band" %}
+<section class="loc-band"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="loc-panel on-dark">
+    <div class="loc-panel-inner">
+      {{ head(s) }}
+      <dl class="loc-list">
+        {%- for sv in site.services %}
+        <div><dt>{{ sv.day }}</dt><dd>{{ sv.time }}<span class="loc-note">{{ sv.note }}</span></dd></div>
+        {%- endfor %}
+        <div><dt>Where</dt><dd>{{ site.address.venue }}{% if site.address.room %}, {{ site.address.room }}{% endif %}<span class="loc-note">{{ site.address.street }}, {{ site.address.suburb }}</span></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+      </dl>
+      {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+      <div class="btns on-dark">
+        <a class="btn btn-primary" href="{{ site.address.map_link }}" target="_blank" rel="noopener"><span>Get directions</span></a>
+        {%- for b in s.buttons %}{% if b.label and b.link %}<a class="btn btn-secondary" href="{{ b.link }}"{% if b.link | isExternal %} target="_blank" rel="noopener"{% endif %}><span>{{ b.label }}</span></a>{% endif %}{% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="loc-map">
+    {%- if preview %}
+    <a class="embed-stand-in" href="{{ site.address.map_link }}" target="_blank" rel="noopener">{{ icon("pin") }}<span>The Google map appears here on the live site</span></a>
+    {%- else %}
+    <iframe title="Map to {{ site.address.venue }}" src="{{ mapSrc }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    {%- endif %}
+  </div>
+</section>
+{%- else %}
 <section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <div class="wrap split split-location">
     <div class="split-text">
@@ -15,9 +45,10 @@
         {%- if preview %}
         <a class="embed-stand-in" href="{{ site.address.map_link }}" target="_blank" rel="noopener">{{ icon("pin") }}<span>The Google map appears here on the live site</span></a>
         {%- else %}
-        <iframe class="map-embed" title="Map to {{ site.address.venue }}" src="https://www.google.com/maps?q={{ site.address.map_embed_query | urlencode }}&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe class="map-embed" title="Map to {{ site.address.venue }}" src="{{ mapSrc }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         {%- endif %}
       {%- endif %}
     </div>
   </div>
 </section>
+{%- endif %}

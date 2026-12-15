@@ -4,7 +4,14 @@
 
   // Header border once the page scrolls
   const header = document.querySelector(".site-header");
-  const onScroll = () => header && header.classList.toggle("scrolled", window.scrollY > 8);
+  const announce = document.querySelector(".announce");
+  const seeThrough = body.classList.contains("has-photo-hero");
+  const onScroll = () => {
+    if (!header) return;
+    header.classList.toggle("scrolled", window.scrollY > 8);
+    // over a photo banner the header floats; keep it below the announcement bar until that scrolls away
+    if (seeThrough && announce) header.style.top = Math.max(0, announce.offsetHeight - window.scrollY) + "px";
+  };
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 

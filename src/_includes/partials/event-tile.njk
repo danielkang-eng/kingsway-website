@@ -1,0 +1,16 @@
+{#- One event as a photo card. Expects `ev` (an item from collections.events). Events without a photo get a branded panel. -#}
+<li class="event event-tile" data-end="{{ (ev.data.end_date or ev.data.date) | isoDay }}">
+  <a class="event-tile-link" href="{{ ev.url }}">
+    <div class="event-tile-img">
+      {%- if ev.data.image %}<img src="{{ ev.data.image }}" alt="" loading="lazy">
+      {%- else %}<div class="event-tile-fallback" aria-hidden="true">{% include "partials/mark.svg" %}</div>{% endif %}
+      <div class="event-tile-date" aria-hidden="true"><span class="event-day">{{ ev.data.date | dayNum }}</span><span class="event-month">{{ ev.data.date | monthShort }}</span></div>
+    </div>
+    <div class="event-tile-body">
+      {%- if ev.data.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
+      <h3>{{ ev.data.title }}</h3>
+      <p class="event-meta">{{ ev.data.date | dateMedium }}{% if ev.data.time %}, {{ ev.data.time }}{% endif %}</p>
+      {%- if ev.data.summary %}<p class="event-summary">{{ ev.data.summary | truncate(120) }}</p>{% endif %}
+    </div>
+  </a>
+</li>
