@@ -102,9 +102,9 @@
           const res = await fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } });
           if (!res.ok) throw new Error(res.statusText);
           form.reset();
-          status.textContent = "Thank you for getting in touch. We'll get back to you as soon as we can.";
+          status.textContent = "Thanks for getting in touch! We'll get back to you soon.";
         } catch (err) {
-          status.textContent = `Sorry, that didn't send. Please email us at ${form.dataset.email}.`;
+          status.textContent = `Sorry, something went wrong. Please email us at ${form.dataset.email} instead.`;
         }
         button.disabled = false;
         return;

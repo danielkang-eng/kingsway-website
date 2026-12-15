@@ -1,13 +1,13 @@
 ---
 title: Home
 slug: home
-description: Kingsway is a contemporary Reformed evangelical church in Ermington, Sydney. Join us Sundays at 10am at Ermington West Public School, or watch live online.
+description: Kingsway is a Bible-teaching church family in Ermington, Sydney. Join us Sundays at 10am at Ermington West Public School, or watch online.
 sections:
   - type: hero
     style: photo
     label: Kingsway Evangelical Church · Ermington
     heading: Love the King. Live His Way.
-    text: A contemporary church in the Reformed evangelical tradition, made up of young adults, families and children. Wherever you are with God, you're welcome here.
+    text: We're a church family in Ermington of young adults, families and kids, learning to follow Jesus together. Whoever you are and wherever you're at, you're welcome here.
     image: /images/church-family.jpg
     image_alt: The Kingsway church family gathered for a photo on the grass under the trees
     image_position: center 45%
@@ -24,43 +24,43 @@ sections:
     items:
       - icon: kids
         title: Kids program
-        text: Every Sunday during the service, in a fun and safe environment.
+        text: Kids have their own program during the service.
         link: /visit/#kids
-        link_label: About kids
+        link_label: Bringing kids?
       - icon: youtube
         title: Can't make it?
-        text: Join the livestream on YouTube.
+        text: Watch the service live on YouTube.
         link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
         link_label: Watch live
   - type: cards
-    label: Find your way in
+    label: New here?
     heading: Start here
     columns: '3'
     style: photo
     background: white
     items:
-      - title: New to Kingsway?
-        text: What happens on a Sunday, where to park and what to expect when you arrive.
+      - title: First time visiting?
+        text: Find out what happens on a Sunday, where to park and what to expect when you arrive.
         image: /images/after-church.jpg
         link: /visit/
         link_label: Plan your visit
-      - title: Who is Jesus?
-        text: Everything at Kingsway centres on Jesus. Find out who he is and why he matters.
+      - title: Curious about Jesus?
+        text: Jesus is at the heart of everything we do. Find out who he is and why he matters.
         image: /images/sunday-service.jpg
         link: /jesus/
         link_label: Start exploring
-      - title: Got kids?
-        text: Our kids program runs every Sunday, so children can get to know God better too.
+      - title: Bringing the kids?
+        text: Kids have their own program every Sunday, where they learn about God in a fun, safe place.
         image: /images/kids-program.jpg
         link: /ministries/#kids
         link_label: About kids
   - type: window
     label: Who we are
-    heading: A church family to call home
+    heading: A church family you can call home
     body: |-
-      We are a contemporary church standing in the Reformed evangelical tradition. Our community is made up of young adults, families and children who all call this place their home.
+      Kingsway is a church family of young adults, families and children in Ermington. We meet every Sunday to sing, pray and hear from God's word, the Bible.
 
-      Whether you are new to Christianity and curious about who Jesus is, or you're looking for a church community to call your own, Kingsway is excited for you to join us.
+      Maybe you're new to church and curious about Jesus. Maybe you're looking for a church to call home. Either way, we'd love you to join us.
     photos:
       - image: /images/main-hall.jpg
         alt: The congregation in the main hall during a Sunday service
@@ -71,7 +71,7 @@ sections:
       - image: /images/kids-program.jpg
         alt: Kids and leaders in the kids program room
     buttons:
-      - label: More about us
+      - label: Get to know us
         link: /about/
         style: secondary
     background: paper
@@ -82,47 +82,47 @@ sections:
   - type: links
     layout: grid
     label: Keep exploring
-    heading: Where would you like to go next?
+    heading: Where would you like to start?
     background: white
     links:
-      - label: Have a question?
-        text: Send us a message and we'll get back to you.
+      - label: Got a question?
+        text: Send us a message. We're happy to help.
         icon: email
         url: /contact/
       - label: Explore Jesus
-        text: Who he is and why he matters.
+        text: Who is he, and why does he matter?
         icon: book
         url: /jesus/
       - label: Need prayer?
-        text: Let us know how we can pray for you.
+        text: Tell us what's going on. We'd love to pray for you.
         icon: heart
         url: /contact/#prayer-request
       - label: Watch online
-        text: Join the livestream, Sundays at 10am.
+        text: Join us live on YouTube, Sundays at 10am.
         icon: play
         url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
-      - label: Listen to sermons
-        text: On Spotify, Apple Podcasts and YouTube.
+      - label: Listen to a sermon
+        text: Catch up on Spotify, Apple Podcasts or YouTube.
         icon: apple_podcasts
         url: /sermons/
       - label: Get connected
-        text: Kids, groups and ways to serve.
+        text: Find your place in the life of the church.
         icon: users
         url: /ministries/
   - type: events
     label: What's on
-    heading: Upcoming events
+    heading: Coming up at Kingsway
     limit: 3
     hide_when_empty: true
     background: paper
     buttons:
-      - label: All events
+      - label: See all events
         link: /events/
         style: text
   - type: cta
     label: Prayer
-    heading: Need prayer?
-    text: Whatever you're facing, we'd love to pray for you. Send us a prayer request.
+    heading: How can we pray for you?
+    text: Whatever you're facing, you don't have to face it alone. Let us know how we can pray for you.
     background: sand
     buttons:
       - label: Send a prayer request
@@ -135,12 +135,12 @@ sections:
     style: plain
     background: mist
     items:
-      - title: Exploring faith in Jesus?
-        text: Whether you're curious, unsure or just starting out, we'd love to help you look into who Jesus is.
+      - title: Exploring faith?
+        text: Curious, unsure or just starting out? You're welcome to ask questions and take your time. We'd love to help you find out more about Jesus.
         link: /jesus/
         link_label: Start exploring
-      - title: Thinking of calling Kingsway home?
-        text: We'd love to help you get to know the church and find your place in it. Have a chat with one of our pastors.
+      - title: Looking for a church home?
+        text: We'd love to help you get to know Kingsway and find your place here. A great first step is a chat with one of our pastors.
         link: /contact/
         link_label: Get in touch
 ---

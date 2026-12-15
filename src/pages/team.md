@@ -1,17 +1,17 @@
 ---
 title: Our team
 slug: team
-description: Meet the pastors and elders of Kingsway Evangelical Church, Ermington.
+description: Meet the pastors and elders who lead and care for the Kingsway church family in Ermington.
 sections:
   - type: hero
     style: plain
     label: About us
     heading: Our team
-    text: The pastors and elders who serve the Kingsway church family.
+    text: Meet the pastors and elders who lead and care for our church family.
     background: mist
   - type: people
-    label: Our leaders
-    heading: Pastors
+    label: Our pastors
+    heading: Meet our pastors
     background: white
     people:
       - name: Paul Oh
@@ -34,19 +34,19 @@ sections:
           It wasn't until university that he decided to take the claims of Jesus seriously, and he has been following Him ever since. Daniel is convinced that new churches reach new people. His passion is to see God use Kingsway to grow Christians in the faith, and to reach people who have never heard the life-changing news of Jesus.
   - type: text_image
     label: Our elders
-    heading: Paul Oh, Sung-Soo Hong, Mark Bae and Daniel Kang
+    heading: Meet our elders
     body: |-
-      Elders are entrusted with teaching, prayer and decision-making, making sure the church stays faithful to God's Word and mission. They serve alongside the pastors to offer guidance, discipleship and pastoral care.
+      Paul Oh, Sung-Soo Hong, Mark Bae and Daniel Kang serve as Kingsway's elders.
 
-      Through their ministry, the elder board provides spiritual oversight, fostering unity and accountability within the church community.
+      Elders look after the spiritual health of our church. They teach, pray and make decisions together, making sure we stay faithful to God's word and his mission. Alongside the pastors, they offer guidance, discipleship and care, and help keep our church family united.
     image: /images/elders.jpg
     image_alt: Kingsway's four elders standing together
     image_shape: wide
     image_side: right
     background: mist
   - type: cta
-    heading: Want to chat with one of the team?
-    text: Come and say hello on Sunday, or send us a message and we'll put you in touch.
+    heading: Like to chat with one of us?
+    text: Come and say hello on a Sunday, or send us a message and we'll be in touch.
     background: sand
     buttons:
       - label: Get in touch

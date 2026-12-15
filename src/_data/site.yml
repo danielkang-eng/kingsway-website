@@ -1,7 +1,7 @@
 name: Kingsway Evangelical Church
 short_name: Kingsway
 tagline: Love the King. Live His Way.
-description: Kingsway is a contemporary church in the Reformed evangelical tradition, meeting Sundays at 10am at Ermington West Public School. Young adults, families and children all call Kingsway home.
+description: Kingsway is a Bible-teaching church family in Ermington, Sydney, made up of young adults, families and kids. Join us Sundays at 10am at Ermington West Public School.
 url: https://www.kec.org.au
 share_image: /images/church-family.jpg
 
@@ -21,7 +21,7 @@ services:
     day: Sundays
     time: 10am
     place: Main Hall, Ermington West Public School
-    note: About 90 minutes. Kids program runs at the same time.
+    note: About 90 minutes, with a kids program at the same time.
 
 livestream_url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
 
@@ -41,7 +41,7 @@ announcement:
 form_endpoint: ''
 
 footer:
-  blurb: A contemporary church in the Reformed evangelical tradition. Wherever you are with God, you are welcome here.
+  blurb: A church family in Ermington, learning to love the King and live his way. Whoever you are, you're welcome here.
   denomination: Kingsway is a member church of the Fellowship of Independent Evangelical Churches (FIEC).
   denomination_link: https://www.fiec.org.au
 

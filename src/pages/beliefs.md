@@ -1,18 +1,18 @@
 ---
 title: What we believe
 slug: beliefs
-description: Kingsway is an FIEC church and subscribes to the FIEC Statement of Beliefs about God, humanity, the Bible, Jesus Christ, salvation, the Holy Spirit and the church.
+description: What Kingsway believes about God, people, the Bible, Jesus, salvation, the Holy Spirit and the church. We hold to the FIEC Statement of Beliefs.
 sections:
   - type: hero
     style: plain
     label: About us
     heading: What we believe
-    text: Kingsway is an FIEC church and subscribes to the FIEC Statement of Beliefs, set out below.
+    text: The Bible shapes everything we believe. As part of the FIEC, we hold to the FIEC Statement of Beliefs, which you can read below.
     background: mist
   - type: accordion
     label: FIEC Statement of Beliefs
     heading: The heart of our faith
-    intro: Tap each heading to read more. You can also read about the [Fellowship of Independent Evangelical Churches](https://www.fiec.org.au) on their website.
+    intro: Tap a heading to read more. You can find out more about the [Fellowship of Independent Evangelical Churches](https://www.fiec.org.au) on their website.
     background: white
     open_first: true
     items:
@@ -76,8 +76,8 @@ sections:
 
           In church, as in marriage, the roles of men and women are not interchangeable. The differences between men and women are to be expressed within relationships of mutual dependence and service. Only biblically qualified men are to take on the role of elder or to preach in the regular public assembly.
   - type: cta
-    heading: Questions about what we believe?
-    text: We'd be glad to talk. Grab one of the pastors after church, or send us a message.
+    heading: Got questions about what we believe?
+    text: We'd love to talk. Find one of our pastors after church, or send us a message.
     background: sand
     buttons:
       - label: Get in touch

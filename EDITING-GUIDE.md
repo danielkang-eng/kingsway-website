@@ -136,13 +136,25 @@ The kinds of section:
 
 Colours and fonts are built in, so you can't break the brand by editing. Background colours are limited to the palette from the brand review (white, warm white, mist, sand, slate, deep blue). Keep to the supplied logo files in `src/assets/logo`.
 
+### How we write
+
+The website is written for someone who has never been to Kingsway, and may never have been to church. These are suggestions, based on the wording on the site now:
+
+- **Talk to the reader.** Use "you" and "we", as if you were chatting with a visitor after church.
+- **Keep it short.** One idea per sentence, and two or three sentences per paragraph.
+- **Answer their questions.** Headings can be the questions a newcomer has: "Bringing the kids?", "Can I come on my own?", "Where do I park?"
+- **Explain church words.** If you use a word like "Reformed", "Gospel" or "growth group", say what it means in plain words, or use a simpler word.
+- **Give the practical details.** Times, places, parking and what happens next help people feel at ease.
+- **Make buttons specific.** "Plan your visit" and "Send a prayer request" work better than "Click here" or "Learn more".
+- **Be warm, not salesy.** Invite people. Don't pressure them.
+
 ---
 
 ## Before launch: please check
 
 - **Example events:** the three events are examples (they show an "Example" tag). Delete them or replace them with real ones.
 - **Ministries page:** the Young adults, Growth groups and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them.
-- **New wording to approve:** most text is carried over from the current site. These parts are new and need checking by the pastors: the **Who is Jesus?** page, the descriptions under **Love the King** and **Live His Way** on the About page, the line "Wherever you are with God, you're welcome here" (home banner and footer), the card blurbs on the home page, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page (both use facts from the current site), the **Need prayer?** band, and the two **next step** cards (Exploring faith in Jesus? and Thinking of calling Kingsway home?). If you start an Explore or membership course, point those cards at it.
+- **New wording to approve:** the wording across the site has been rewritten to be warmer and easier for newcomers, using the facts from the current site. The pastors should read it through, especially the **Who is Jesus?** page, **What kind of church are we?** on the About page, the descriptions under **Love the King** and **Live His Way**, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page, the **How can we pray for you?** band, and the two **next step** cards. The Statement of Beliefs and the pastors' bios are unchanged. If you start an Explore or membership course, point the next step cards at it.
 - **Podcast links:** the Spotify and Apple Podcasts links currently open a search for "Kingsway Evangelical Church". Replace them with your show's direct links in Settings > Site settings, and on the Home and Sermons pages.
 - **Phone number:** add one in Site settings if you'd like it shown.
 - **Contact form:** set up Formspree (Part 1, step 5).

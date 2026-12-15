@@ -1,34 +1,34 @@
 ---
 title: Give
 slug: give
-description: Giving to Kingsway supports our ministry, global missions and acts of mercy. Bank details for regular or one-off giving.
+description: Thank you for giving to Kingsway. Here's where your gift goes, and how to give by bank transfer.
 sections:
   - type: hero
     style: plain
     label: Give
-    heading: Thank you for giving to advance God's mission
-    text: At Kingsway, financial giving is a meaningful way to support our ministry and mission.
+    heading: Thank you for giving
+    text: Giving is one way we get to share in God's work, here in Ermington and around the world. Thank you for being part of it.
     background: mist
   - type: cards
-    label: Where it goes
-    heading: We encourage our members to give towards
+    label: Where your giving goes
+    heading: Your gift supports
     columns: '3'
     style: plain
     background: white
     items:
       - title: Our church
         text: The ongoing ministry of Kingsway.
-      - title: Global missions
-        text: Including support for our missionary partners.
+      - title: Global mission
+        text: Our missionary partners, sharing the good news of Jesus.
       - title: Acts of mercy
-        text: To the Christian poor, through our partnership with Compassion Australia.
+        text: Christians in need, through our partnership with Compassion Australia.
   - type: details
     label: How to give
-    heading: Bank transfer
+    heading: Give by bank transfer
     body: |-
-      To set up regular giving or make a one-off donation, use the bank details here.
+      You can set up regular giving or make a one-off gift using these bank details.
 
-      An offering box at the entrance is provided for non-electronic contributions. We don't pass a collection plate during our Sunday gatherings, and if you're visiting, please feel no obligation to give.
+      Prefer cash? There's an offering box at the entrance. We don't pass around a collection plate, and if you're visiting, please don't feel you need to give.
     card_title: Bank details
     rows:
       - label: Account name

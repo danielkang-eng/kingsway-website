@@ -1,13 +1,13 @@
 ---
 title: Plan your visit
 slug: visit
-description: Visiting Kingsway for the first time? Sunday service is at 10am in the Main Hall at Ermington West Public School. Here's what to expect, parking and our kids program.
+description: Coming to Kingsway for the first time? Here's what to expect on a Sunday, where we meet, where to park and what's on for kids.
 sections:
   - type: hero
     style: split
     label: Sundays at Kingsway
     heading: Plan your visit
-    text: We'd love to welcome you this Sunday. Here's everything you need to know before you come.
+    text: Coming for the first time? We'd love to meet you. Here's everything you need to know, so you can walk in feeling at home.
     image: /images/after-church.jpg
     image_alt: People chatting outside the hall after church
     background: mist
@@ -15,7 +15,7 @@ sections:
       - label: Get directions
         link: https://www.google.com/maps/search/?api=1&query=Ermington+West+Public+School+Vignes+Street+Ermington+NSW+2115
         style: primary
-      - label: Ask us a question
+      - label: Ask us anything
         link: /contact/
         style: secondary
   - type: service_times
@@ -33,26 +33,26 @@ sections:
     steps:
       - icon: car
         title: Park nearby
-        text: Please park on the side streets. On-site parking is kept for prams and people with limited mobility.
+        text: Park on the streets around the school. On-site spots are kept for prams and anyone with limited mobility.
       - icon: walk
         title: Walk in
-        text: Come in through the school's pedestrian entrance, marked green on the [parking map](#parking).
+        text: Use the school's pedestrian entrance. It's marked green on the [map below](#parking).
       - icon: kids
         title: Check in the kids
         text: Bringing children? Check them in at the Main Hall desk and we'll show you to the kids room.
       - icon: clock
-        title: Join the service
+        title: Find a seat
         text: Grab a seat in the Main Hall. We start at 10am and finish after about 90 minutes.
       - icon: chat
-        title: Stay for a chat
-        text: Hang around afterwards and say hello. We'd love to meet you.
+        title: Stay and say hello
+        text: Hang around after the service. We'd love to get to know you.
   - type: text_image
     label: What to expect
-    heading: Sing, pray and hear God's word together
+    heading: What happens on a Sunday?
     body: |-
-      Our services usually run for about 90 minutes. We sing together, pray together and hear God speak to us as the Bible is preached.
+      Our services run for about 90 minutes. We sing together, pray together and hear from the Bible as it's explained in a talk.
 
-      You don't need to know anyone or bring anything. Come as you are, grab a seat, and stay for a chat afterwards.
+      You don't need to know anyone, bring anything or know what to do. Just come as you are.
     image: /images/sunday-service.jpg
     image_alt: The congregation standing to sing during a Sunday service
     image_shape: arch
@@ -61,11 +61,11 @@ sections:
   - type: text_image
     anchor: kids
     label: Kids program
-    heading: Kids get to know God too
+    heading: Bringing the kids?
     body: |-
-      Every Sunday at 10am, our kids get to know God better in a fun and safe environment.
+      Kids are a big part of our church family. Every Sunday at 10am, they have their own program where they get to know God in a fun, safe place.
 
-      Check in at the Main Hall desk, then drop off your little ones before heading into the service. The team at the check-in desk will show you the way to the kids room.
+      When you arrive, check in at the Main Hall desk. The team there will show you the way to the kids room before you head into the service.
     image: /images/kids-program.jpg
     image_alt: Children and leaders in the kids program room
     image_shape: arch
@@ -76,9 +76,9 @@ sections:
     label: Getting here
     heading: Where we meet and where to park
     body: |-
-      On-site parking is for **parents with prams** and **people with limited mobility**. The entrance and car park are marked in red on the map.
+      On-site parking is kept for **parents with prams** and **people with limited mobility**. The entrance and car park are marked red on the map.
 
-      Everyone else, please park on the side streets marked in yellow. The pedestrian entrance to the school is marked in green.
+      Everyone else, please park on the nearby streets marked yellow. The pedestrian entrance is marked green.
     image: /images/parking-map.jpg
     image_alt: Map of Ermington West Public School showing the car park entrance in red, side street parking in yellow and the pedestrian entrance in green
     caption: Red, on-site parking for prams and limited mobility. Yellow, street parking. Green, pedestrian entrance.
@@ -87,26 +87,28 @@ sections:
   - type: video
     label: See for yourself
     heading: Wondering what a Sunday looks like?
-    intro: Our services are livestreamed on YouTube. Watch live on Sundays at 10am, or [catch up on past services](https://youtube.com/@kingswayevangelicalchurch).
+    intro: Take a look before you come. We livestream every Sunday at 10am, and you can [watch past services](https://youtube.com/@kingswayevangelicalchurch) any time.
     url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
     background: mist
   - type: accordion
     label: Questions
     heading: Good to know
-    intro: Anything else? [Send us a message](/contact/) and we'll get back to you.
+    intro: Got a question that's not here? [Ask us anything](/contact/). We're happy to help.
     background: paper
     open_first: true
     items:
       - title: How long is the service?
-        body: About 90 minutes, including singing, prayer and a Bible talk.
+        body: About 90 minutes. That includes singing, prayer and a Bible talk.
+      - title: Can I come on my own?
+        body: Of course. You don't need to know anyone to come along. Stay for a chat afterwards and we'll be glad to meet you.
       - title: Is there something for my kids?
-        body: Yes. Our kids program runs every Sunday during the service. Check in at the Main Hall desk and you'll be shown to the kids room.
-      - title: Do I need to give money?
-        body: No. We don't pass a collection plate, and if you're visiting please feel no obligation to give.
+        body: Yes. Kids have their own program every Sunday during the service. Check in at the Main Hall desk and we'll show you where to go.
+      - title: Do I have to give money?
+        body: Not at all. We don't pass around a collection plate, and if you're visiting there's no expectation to give.
       - title: Can I watch online?
-        body: Yes. The service is livestreamed on [YouTube](https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live) each Sunday at 10am.
+        body: Yes. We livestream the service on [YouTube](https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live) every Sunday at 10am.
       - title: Where do I park?
-        body: Please park on the side streets around the school. On-site parking is kept for parents with prams and people with limited mobility. See the map above.
+        body: On the streets around the school. On-site parking is kept for parents with prams and people with limited mobility. See the map above.
   - type: cards
     label: Your next step
     heading: Wherever you're at, there's a next step
@@ -114,12 +116,12 @@ sections:
     style: plain
     background: mist
     items:
-      - title: Exploring faith in Jesus?
-        text: Whether you're curious, unsure or just starting out, we'd love to help you look into who Jesus is.
+      - title: Exploring faith?
+        text: Curious, unsure or just starting out? You're welcome to ask questions and take your time. We'd love to help you find out more about Jesus.
         link: /jesus/
         link_label: Start exploring
-      - title: Thinking of calling Kingsway home?
-        text: We'd love to help you get to know the church and find your place in it. Have a chat with one of our pastors.
+      - title: Looking for a church home?
+        text: We'd love to help you get to know Kingsway and find your place here. A great first step is a chat with one of our pastors.
         link: /contact/
         link_label: Get in touch
 ---
