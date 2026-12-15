@@ -1,10 +1,12 @@
 ---
 title: Who we are
 slug: about
-description: Get to know Kingsway, a Bible-teaching church family in Ermington. Our story, what we're about and what matters to us.
+description: >-
+  Get to know Kingsway, a Bible-teaching church family in Ermington. Our story,
+  what we're about and what matters to us.
+published: true
 sections:
-  - type: hero
-    style: photo
+  - style: photo
     size: short
     label: About us
     heading: Who we are
@@ -12,62 +14,83 @@ sections:
     image: /images/main-hall.jpg
     image_alt: The congregation in the main hall
     image_position: center 60%
-  - type: text_image
-    label: Our story
+    type: hero
+  - label: Our story
     heading: Where it all began
-    body: |-
-      Kingsway began in 2021, when about 50 people came together with a simple hope: to see God revive our generation.
+    body: >-
+      Kingsway began in 2021, when about 50 people came together with a simple
+      hope: to see the good news of the Christian faith (The Gospel) revive our
+      generation.
 
-      God has been kind to us since then. We've grown every year. We've seen people come to know Jesus, welcomed new brothers and sisters into our church family, and watched the good news of Jesus keep changing lives.
+
+      God has been kind to us since then. We've grown every year. We've seen
+      people come to know Jesus, welcomed new brothers and sisters into our
+      church family, and watched the good news of Jesus keep changing lives.
     image: /images/church-family.jpg
     image_alt: The Kingsway church family outdoors
     image_shape: arch
     image_side: right
     background: white
-  - type: text
-    label: What kind of church are we?
+    type: text_image
+  - label: What kind of church are we?
     heading: Bible-teaching and Jesus-centred
-    body: |-
-      We're an evangelical church in the Reformed tradition. Put simply, that means we believe the Bible is God's word, and that it all points us to Jesus.
+    body: >-
+      We're an evangelical church in the Reformed tradition. Put simply, this
+      means we are a bible believing, bible teaching church - convinced every
+      part of the bible points us to Jesus.
 
-      So on a Sunday you'll hear the Bible explained clearly, and what it means for everyday life. We're also part of the Fellowship of Independent Evangelical Churches (FIEC), a family of like-minded churches across Australia.
+
+      So on a Sunday you'll hear the Bible explained clearly, and what it means
+      for everyday life. We're also part of the Fellowship of Independent
+      Evangelical Churches (FIEC), a family of like-minded churches across
+      Australia.
     buttons:
       - label: What we believe
         link: /beliefs/
         style: text
+    align: left
+    width: normal
     background: paper
-  - type: statement
-    label: Our vision
+    type: text
+  - label: Our vision
     text: To see the Gospel revive our generation and beyond.
     background: slate
-  - type: cards
-    label: Our mission
+    type: statement
+  - label: Our mission
     heading: Love the King. Live His Way.
     intro: Our mission in six words.
-    columns: '2'
+    columns: "2"
     style: plain
-    background: mist
     items:
       - title: Love the King
-        text: Getting to know Jesus, our King, and loving him more as we hear him speak in the Bible.
+        text: >-
+          Getting to know Jesus our King, loving him more as we hear him speak
+          in the Bible.
+        example: false
       - title: Live His Way
-        text: Letting his word shape our lives, our homes and our church family.
-  - type: cards
-    label: Our values
+        text: Letting his teaching shape our lives, our homes and our church family.
+        example: false
+    background: mist
+    type: cards
+  - label: Our values
     heading: What matters to us
-    columns: '3'
+    columns: "3"
     style: outline
-    background: white
     items:
-      - title: Gospel-centred
-      - title: Passionate theology
-      - title: Life together
-      - title: Radical generosity
-      - title: Missional disciplers
-  - type: cta
-    heading: Want to know more?
+      - title: Being Gospel-centred
+        example: false
+      - title: Having Passionate theology
+        example: false
+      - title: Doing Life together
+        example: false
+      - title: Expressing Radical generosity
+        example: false
+      - title: Creating Missional disciplers
+        example: false
+    background: white
+    type: cards
+  - heading: Want to know more?
     text: Read what we believe, or meet the people who lead our church.
-    background: sand
     buttons:
       - label: What we believe
         link: /beliefs/
@@ -75,4 +98,6 @@ sections:
       - label: Meet our team
         link: /team/
         style: secondary
+    background: sand
+    type: cta
 ---
