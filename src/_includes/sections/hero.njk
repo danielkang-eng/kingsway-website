@@ -1,0 +1,40 @@
+{#- HERO: style = photo (full-width photo), split (text beside an arched photo) or plain (colour band) -#}
+{%- set style = s.style or ("photo" if s.image else "plain") -%}
+{%- if style == "photo" and s.image %}
+<section class="hero hero-photo{% if s.size == 'short' %} hero-short{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <img class="hero-bg" src="{{ s.image }}" alt="{{ s.image_alt or '' }}" style="object-position: {{ s.image_position or 'center' }}" fetchpriority="high">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+      <h1>{{ s.heading | default(title) }}</h1>
+      {%- if s.text %}<div class="lede">{{ s.text | md | safe }}</div>{% endif %}
+      {{ buttons(s.buttons, "on-dark") }}
+    </div>
+  </div>
+</section>
+{%- elif style == "split" %}
+<section class="hero hero-split bg-{{ s.background or 'mist' }}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap hero-split-grid">
+    <div class="hero-copy">
+      {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+      <h1>{{ s.heading | default(title) }}</h1>
+      {%- if s.text %}<div class="lede">{{ s.text | md | safe }}</div>{% endif %}
+      {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    </div>
+    {%- if s.image %}
+    <figure class="arch hero-arch"><img src="{{ s.image }}" alt="{{ s.image_alt or '' }}" style="object-position: {{ s.image_position or 'center' }}" fetchpriority="high"></figure>
+    {%- endif %}
+  </div>
+</section>
+{%- else %}
+<section class="hero hero-plain bg-{{ s.background or 'mist' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="mark-watermark" aria-hidden="true">{% include "partials/mark.svg" %}</div>
+  <div class="wrap hero-copy">
+    {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+    <h1>{{ s.heading | default(title) }}</h1>
+    {%- if s.text %}<div class="lede">{{ s.text | md | safe }}</div>{% endif %}
+    {{ buttons(s.buttons, "on-dark" if dark else "") }}
+  </div>
+</section>
+{%- endif %}

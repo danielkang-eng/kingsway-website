@@ -1,0 +1,17 @@
+{#- EVENTS: upcoming events from the Events list. Past events drop off automatically. -#}
+{%- set list = collections.events | upcoming -%}
+{%- if s.limit %}{% set list = list.slice(0, s.limit) %}{% endif -%}
+{%- if list.length or not s.hide_when_empty %}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s) }}
+    {%- if list.length %}
+    <ul class="events" data-events>
+      {%- for ev in list %}{% include "partials/event-card.njk" %}{% endfor %}
+    </ul>
+    {%- endif %}
+    <p class="events-empty"{% if list.length %} hidden{% endif %}>{{ s.empty_text or "There are no upcoming events listed right now. Check back soon." }}</p>
+    {{ buttons(s.buttons, "on-dark" if dark else "") }}
+  </div>
+</section>
+{%- endif %}

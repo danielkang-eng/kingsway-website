@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+---
+{%- from "partials/sechead.njk" import head -%}
+{%- from "partials/buttons.njk" import buttons -%}
+{%- from "partials/icons.njk" import icon -%}
+{%- for s in sections -%}
+{%- set dark = s.background in ["slate", "deep"] -%}
+{% include "sections/" + s.type + ".njk" ignore missing %}
+{%- endfor -%}
+{%- if content | trim %}
+<section class="sec bg-white">
+  <div class="wrap prose">{{ content | safe }}</div>
+</section>
+{%- endif %}

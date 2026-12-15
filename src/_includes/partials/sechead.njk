@@ -1,0 +1,10 @@
+{#- Section heading: small label, heading and intro text -#}
+{% macro head(s, cls="") -%}
+{%- if s.label or s.heading or s.intro -%}
+<div class="sec-head {{ cls }}">
+  {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif -%}
+  {%- if s.heading %}<h2>{{ s.heading }}</h2>{% endif -%}
+  {%- if s.intro %}<div class="intro">{{ s.intro | md | safe }}</div>{% endif -%}
+</div>
+{%- endif -%}
+{%- endmacro %}

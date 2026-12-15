@@ -1,0 +1,658 @@
+# Pages CMS configuration: this file controls what editors see at app.pagescms.org.
+# Docs: https://pagescms.org/docs/configuration/
+
+media:
+  - name: images
+    label: Photos and files
+    icon: Image01
+    input: src/images
+    output: /images
+    categories: [image, document]
+    rename: safe
+    maxsize: 10MB
+
+components:
+  # ---- Reusable fields ----
+  label:
+    type: string
+    label: Small label
+    description: Optional short line in spaced capitals above the heading, e.g. "Our story".
+  heading:
+    type: string
+    label: Heading
+  intro:
+    type: rich-text
+    label: Intro text
+    description: Optional. A sentence or two under the heading.
+  body:
+    type: rich-text
+    label: Text
+  anchor:
+    type: string
+    label: Section link name
+    description: Optional. Lets you link straight to this section. For example "kids" on the Sundays page makes the link /visit/#kids.
+    pattern:
+      regex: '^[a-z0-9-]*$'
+      message: Use lower case letters, numbers and dashes only
+  background:
+    type: select
+    label: Background colour
+    options:
+      values:
+        - { value: white, label: White }
+        - { value: paper, label: Warm white }
+        - { value: mist, label: Mist (pale blue) }
+        - { value: sand, label: Sand }
+        - { value: slate, label: Slate (dark) }
+        - { value: deep, label: Deep blue (dark) }
+  link:
+    type: string
+    label: Link
+    description: A page on this site, like /visit/ or /give/, or a full web address starting with https://
+  button:
+    type: object
+    label: Button
+    fields:
+      - { name: label, type: string, label: Button text }
+      - { name: link, component: link }
+      - name: style
+        type: select
+        label: Style
+        default: primary
+        options:
+          values:
+            - { value: primary, label: Solid }
+            - { value: secondary, label: Outline }
+            - { value: text, label: Text link with arrow }
+  image_alt:
+    type: string
+    label: Photo description
+    description: Describe the photo in a few words for people using screen readers, e.g. "Kids doing craft in the hall".
+  image_position:
+    type: string
+    label: Photo focus point
+    description: Optional. Which part of the photo to keep in view when it's cropped. For example "center", "top", "center 30%".
+  icon:
+    type: select
+    label: Icon
+    options:
+      values:
+        - { value: clock, label: Clock }
+        - { value: pin, label: Map pin }
+        - { value: kids, label: Kids }
+        - { value: calendar, label: Calendar }
+        - { value: book, label: Bible }
+        - { value: heart, label: Heart }
+        - { value: email, label: Email }
+        - { value: phone, label: Phone }
+        - { value: car, label: Car }
+        - { value: walk, label: Door }
+        - { value: chat, label: Chat }
+        - { value: users, label: People }
+        - { value: play, label: Play }
+        - { value: youtube, label: YouTube }
+        - { value: spotify, label: Spotify }
+        - { value: apple_podcasts, label: Apple Podcasts }
+        - { value: instagram, label: Instagram }
+        - { value: facebook, label: Facebook }
+        - { value: arrow, label: Arrow }
+
+  # ---- Page sections ----
+  hero_block:
+    label: Banner (top of page)
+    type: object
+    fields:
+      - name: style
+        type: select
+        label: Style
+        default: photo
+        options:
+          values:
+            - { value: photo, label: Full-width photo }
+            - { value: split, label: Text beside an arched photo }
+            - { value: plain, label: Colour band, no photo }
+      - name: size
+        type: select
+        label: Height (full-width photo only)
+        default: tall
+        options:
+          values:
+            - { value: tall, label: Tall }
+            - { value: short, label: Short }
+      - { name: label, component: label }
+      - { name: heading, component: heading, required: true }
+      - { name: text, type: rich-text, label: Text }
+      - { name: image, type: image, label: Photo }
+      - { name: image_alt, component: image_alt }
+      - { name: image_position, component: image_position }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: background, component: background, description: For the split and colour band styles. }
+      - { name: anchor, component: anchor }
+
+  service_times_block:
+    label: Service times and location
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: items
+        type: object
+        list: true
+        label: Extra items
+        description: Service times and the address come from Site settings. Add anything else here, such as the kids program or livestream.
+        fields:
+          - { name: icon, component: icon }
+          - { name: title, type: string, label: Title }
+          - { name: text, type: string, label: Text }
+          - { name: link, component: link }
+          - { name: link_label, type: string, label: Link text }
+      - { name: background, component: background, default: mist }
+      - { name: anchor, component: anchor }
+
+  text_block:
+    label: Text
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: body, component: body }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - name: align
+        type: select
+        label: Alignment
+        default: left
+        options:
+          values:
+            - { value: left, label: Left }
+            - { value: center, label: Centred }
+      - name: width
+        type: select
+        label: Width
+        default: normal
+        options:
+          values:
+            - { value: normal, label: Normal }
+            - { value: wide, label: Wide }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  text_image_block:
+    label: Text and photo
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: body, component: body }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: image, type: image, label: Photo }
+      - { name: image_alt, component: image_alt }
+      - { name: image_position, component: image_position }
+      - name: image_shape
+        type: select
+        label: Photo shape
+        default: arch
+        options:
+          values:
+            - { value: arch, label: Arch (like the logo window) }
+            - { value: rounded, label: Rectangle }
+            - { value: wide, label: Keep the photo's own shape }
+      - name: image_side
+        type: select
+        label: Photo side
+        default: right
+        options:
+          values:
+            - { value: right, label: Right }
+            - { value: left, label: Left }
+      - { name: caption, type: string, label: Photo caption }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  window_block:
+    label: Text and four photos (window)
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: body, component: body }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - name: photos
+        type: object
+        list: true
+        label: Photos
+        description: Add four photos. They are arranged like the four panes of the Kingsway window.
+        fields:
+          - { name: image, type: image, label: Photo }
+          - { name: alt, component: image_alt }
+          - { name: position, component: image_position }
+      - name: image_side
+        type: select
+        label: Photo side
+        default: right
+        options:
+          values:
+            - { value: right, label: Right }
+            - { value: left, label: Left }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  cards_block:
+    label: Cards
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: columns
+        type: select
+        label: Cards per row
+        default: '3'
+        options:
+          values: ['2', '3', '4']
+      - name: style
+        type: select
+        label: Card style
+        default: photo
+        options:
+          values:
+            - { value: photo, label: With photos }
+            - { value: plain, label: Coloured panels }
+            - { value: outline, label: Outlined, title only }
+      - name: items
+        type: object
+        list: true
+        label: Cards
+        fields:
+          - { name: title, type: string, label: Title }
+          - { name: text, type: rich-text, label: Text }
+          - { name: image, type: image, label: Photo }
+          - { name: image_alt, component: image_alt }
+          - { name: link, component: link }
+          - { name: link_label, type: string, label: Link text, description: 'For example "Find out more".' }
+          - { name: example, type: boolean, label: Show an "Example" tag, description: Turn off once you've written the real content. }
+          - { name: anchor, component: anchor }
+      - { name: buttons, component: button, list: true, label: Buttons under the cards }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  people_block:
+    label: People
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: people
+        type: object
+        list: true
+        label: People
+        fields:
+          - { name: name, type: string, label: Name, required: true }
+          - { name: role, type: string, label: Role }
+          - { name: photo, type: image, label: Photo, description: A portrait (taller than wide) works best. }
+          - { name: photo_position, component: image_position }
+          - { name: bio, type: rich-text, label: Bio }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  statement_block:
+    label: Big statement
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: text, type: text, label: Statement, required: true }
+      - { name: caption, type: string, label: Caption, description: Optional, e.g. a Bible reference. }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: background, component: background, default: slate }
+      - { name: anchor, component: anchor }
+
+  cta_block:
+    label: Call to action band
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: text, type: rich-text, label: Text }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: image, type: image, label: Background photo, description: Optional. Text turns white over a photo. }
+      - { name: background, component: background, default: sand }
+      - { name: anchor, component: anchor }
+
+  accordion_block:
+    label: Questions / fold-out sections
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: items
+        type: object
+        list: true
+        label: Items
+        fields:
+          - { name: title, type: string, label: Question or heading }
+          - { name: body, type: rich-text, label: Answer or text }
+      - { name: open_first, type: boolean, label: Open the first item }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  details_block:
+    label: Text and details card
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: body, component: body }
+      - { name: card_title, type: string, label: Card title, description: 'For example "Bank details".' }
+      - name: rows
+        type: object
+        list: true
+        label: Details
+        fields:
+          - { name: label, type: string, label: Label }
+          - { name: value, type: string, label: Value }
+          - { name: copy, type: boolean, label: Show a copy button }
+      - { name: note, type: rich-text, label: Note under the card }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  links_block:
+    label: Link buttons with icons
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: layout
+        type: select
+        label: Layout
+        default: list
+        options:
+          values:
+            - { value: list, label: List beside the heading }
+            - { value: grid, label: Grid of tiles under the heading }
+      - name: links
+        type: object
+        list: true
+        label: Links
+        fields:
+          - { name: label, type: string, label: Title }
+          - { name: text, type: string, label: Small text }
+          - { name: icon, component: icon }
+          - { name: url, component: link }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  steps_block:
+    label: Steps
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - name: steps
+        type: object
+        list: true
+        label: Steps
+        description: Three to five steps work best.
+        fields:
+          - { name: icon, component: icon }
+          - { name: title, type: string, label: Title }
+          - { name: text, type: rich-text, label: Text }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  events_block:
+    label: Upcoming events
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: limit, type: number, label: How many to show, description: Leave empty to show all upcoming events. }
+      - { name: hide_when_empty, type: boolean, label: Hide this section when there are no events }
+      - { name: empty_text, type: string, label: Text when there are no events }
+      - { name: buttons, component: button, list: true, label: Buttons }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  contact_form_block:
+    label: Contact form
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: topics, type: string, list: true, label: Topics people can choose }
+      - { name: button_label, type: string, label: Button text, default: Send message }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  location_block:
+    label: Location and map
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: body, type: rich-text, label: Text, description: The address comes from Site settings. Add parking notes here. }
+      - { name: image, type: image, label: Picture, description: 'Optional, e.g. a parking map.' }
+      - { name: image_alt, component: image_alt }
+      - { name: caption, type: string, label: Picture caption }
+      - { name: show_map, type: boolean, label: Show a Google map, default: true }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  video_block:
+    label: YouTube video
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: url, type: string, label: YouTube link, description: 'Paste a video, playlist or channel link. A channel link like https://www.youtube.com/channel/.../live shows the livestream.' }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+content:
+  - name: pages
+    label: Pages
+    icon: File02
+    type: collection
+    path: src/pages
+    filename: '{fields.slug}.md'
+    exclude: [pages.11tydata.js]
+    create:
+      label: New page
+    view:
+      primary: title
+      fields: [title, slug]
+      search: [title, slug]
+    fields:
+      - { name: title, type: string, label: Page title, required: true }
+      - name: slug
+        type: string
+        label: Page address
+        required: true
+        description: 'Lower case letters, numbers and dashes. "home" is the home page. "give" makes the page kec.org.au/give/. After changing it, update any menu links that point here.'
+        pattern:
+          regex: '^[a-z0-9-]+$'
+          message: Use lower case letters, numbers and dashes only
+      - { name: description, type: text, label: Description for Google, description: One or two sentences that appear in search results and when the page is shared. }
+      - { name: published, type: boolean, label: Published, default: true, description: Turn off to hide the page from the website without deleting it. }
+      - name: sections
+        label: Page sections
+        description: Add, remove and drag sections into order. Each section is a band across the page.
+        type: block
+        list: true
+        blockKey: type
+        blocks:
+          - { name: hero, component: hero_block }
+          - { name: service_times, component: service_times_block }
+          - { name: text, component: text_block }
+          - { name: text_image, component: text_image_block }
+          - { name: window, component: window_block }
+          - { name: cards, component: cards_block }
+          - { name: people, component: people_block }
+          - { name: statement, component: statement_block }
+          - { name: cta, component: cta_block }
+          - { name: accordion, component: accordion_block }
+          - { name: details, component: details_block }
+          - { name: links, component: links_block }
+          - { name: steps, component: steps_block }
+          - { name: events, component: events_block }
+          - { name: contact_form, component: contact_form_block }
+          - { name: location, component: location_block }
+          - { name: video, component: video_block }
+      - { name: body, type: rich-text, label: Extra text, description: Usually left empty. Appears at the bottom of the page. }
+
+  - name: events
+    label: Events
+    icon: Calendar03
+    type: collection
+    path: src/events
+    filename: '{primary}.md'
+    exclude: [events.11tydata.js]
+    create:
+      label: New event
+    view:
+      primary: title
+      fields: [title, date, location]
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, type: string, label: Event name, required: true }
+      - { name: date, type: date, label: Date, required: true }
+      - { name: end_date, type: date, label: End date, description: Only for events over more than one day. }
+      - { name: time, type: string, label: Time, description: 'For example "7am" or "10am to 2pm".' }
+      - { name: location, type: string, label: Where }
+      - { name: summary, type: text, label: Short summary, description: One sentence shown in event lists. }
+      - { name: image, type: image, label: Photo }
+      - { name: image_alt, component: image_alt }
+      - { name: cost, type: string, label: Cost }
+      - { name: contact, type: string, label: Contact person or email }
+      - { name: signup_link, type: string, label: Registration link }
+      - { name: signup_label, type: string, label: Registration button text, default: Register }
+      - { name: example, type: boolean, label: Show an "Example" tag }
+      - { name: published, type: boolean, label: Published, default: true }
+      - { name: body, type: rich-text, label: Details }
+
+  - name: settings_group
+    label: Settings
+    type: group
+    items:
+      - name: settings
+        label: Site settings
+        icon: Settings02
+        type: file
+        path: src/_data/site.yml
+        fields:
+          - { name: name, type: string, label: Church name }
+          - { name: short_name, type: string, label: Short name }
+          - { name: tagline, type: string, label: Tagline }
+          - { name: description, type: text, label: Description for Google, description: Used on pages that don't have their own description. }
+          - { name: url, type: string, label: Website address, description: 'The live address, e.g. https://www.kec.org.au' }
+          - { name: share_image, type: image, label: Sharing photo, description: Shown when a page without its own banner photo is shared on social media. }
+          - { name: email, type: string, label: Email }
+          - { name: phone, type: string, label: Phone, description: Leave empty to hide. }
+          - name: address
+            type: object
+            label: Address
+            fields:
+              - { name: venue, type: string, label: Venue }
+              - { name: room, type: string, label: Room }
+              - { name: street, type: string, label: Street }
+              - { name: suburb, type: string, label: Suburb, state and postcode }
+              - { name: map_link, type: string, label: Google Maps link }
+              - { name: map_embed_query, type: string, label: Address for the embedded map }
+          - name: services
+            type: object
+            list: true
+            label: Services
+            description: Used on the home page, the Sundays page, the footer and the mobile menu.
+            fields:
+              - { name: name, type: string, label: Service name }
+              - { name: day, type: string, label: Day, description: 'For example "Sundays".' }
+              - { name: time, type: string, label: Time, description: 'For example "10am".' }
+              - { name: place, type: string, label: Place }
+              - { name: note, type: string, label: Note }
+          - { name: livestream_url, type: string, label: Livestream link }
+          - name: social
+            type: object
+            label: Social media and podcasts
+            description: Leave any empty to hide it.
+            fields:
+              - { name: youtube, type: string, label: YouTube }
+              - { name: instagram, type: string, label: Instagram }
+              - { name: facebook, type: string, label: Facebook }
+              - { name: spotify, type: string, label: Spotify podcast }
+              - { name: apple_podcasts, type: string, label: Apple Podcasts }
+          - name: announcement
+            type: object
+            label: Announcement bar
+            description: A thin bar across the top of every page, e.g. for Christmas or Easter services.
+            fields:
+              - { name: show, type: boolean, label: Show the announcement bar }
+              - { name: text, type: string, label: Text }
+              - { name: link_label, type: string, label: Link text }
+              - { name: link, type: string, label: Link }
+          - { name: form_endpoint, type: string, label: Contact form address, description: 'Paste the form address from Formspree (e.g. https://formspree.io/f/abcdwxyz). While empty, the contact form opens an email instead.' }
+          - name: footer
+            type: object
+            label: Footer
+            fields:
+              - { name: blurb, type: text, label: Short description }
+              - { name: denomination, type: string, label: Denomination line }
+              - { name: denomination_link, type: string, label: Denomination link }
+          - name: redirects
+            type: object
+            list: true
+            label: Old addresses
+            description: Sends visitors from old web addresses to the new pages.
+            fields:
+              - { name: from, type: string, label: Old address, description: 'For example /about-us/' }
+              - { name: to, type: string, label: New address, description: 'For example /about/' }
+
+      - name: navigation
+        label: Menu
+        icon: Menu01
+        type: file
+        path: src/_data/navigation.yml
+        fields:
+          - name: items
+            type: object
+            list: true
+            label: Menu items
+            description: Drag to reorder. Add drop-down links under an item if you like.
+            fields:
+              - { name: label, type: string, label: Text }
+              - { name: link, component: link }
+              - name: children
+                type: object
+                list: true
+                label: Drop-down links
+                fields:
+                  - { name: label, type: string, label: Text }
+                  - { name: link, component: link }
+          - name: button
+            type: object
+            label: Menu button
+            description: The highlighted button at the end of the menu.
+            fields:
+              - { name: label, type: string, label: Text }
+              - { name: link, component: link }
+          - name: footer_links
+            type: object
+            list: true
+            label: Footer links
+            fields:
+              - { name: label, type: string, label: Text }
+              - { name: link, component: link }

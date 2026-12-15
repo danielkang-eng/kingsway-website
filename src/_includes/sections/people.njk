@@ -1,0 +1,21 @@
+{#- PEOPLE: staff, pastors or leaders with photo, role and bio -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s) }}
+    <ul class="people">
+      {%- for p in s.people %}
+      <li class="person">
+        <figure class="person-photo arch">
+          {%- if p.photo %}<img src="{{ p.photo }}" alt="{{ p.name }}" loading="lazy" style="object-position: {{ p.photo_position or 'center 30%' }}">
+          {%- else %}<span class="initials" aria-hidden="true">{{ p.name | first }}</span>{% endif %}
+        </figure>
+        <div class="person-text">
+          <h3>{{ p.name }}</h3>
+          {%- if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
+          {%- if p.bio %}<div class="prose">{{ p.bio | md | safe }}</div>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

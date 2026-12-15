@@ -1,0 +1,47 @@
+{%- from "partials/icons.njk" import icon -%}
+<footer class="site-footer">
+  <div class="mark-watermark" aria-hidden="true">{% include "partials/mark.svg" %}</div>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/" aria-label="{{ site.name }}, home">{% include "partials/logo.svg" %}</a>
+      <p>{{ site.footer.blurb }}</p>
+      <ul class="social">
+        {%- set socials = [["youtube","YouTube"],["instagram","Instagram"],["facebook","Facebook"],["spotify","Spotify"],["apple_podcasts","Apple Podcasts"]] %}
+        {%- for s in socials %}{% if site.social[s[0]] %}
+        <li><a href="{{ site.social[s[0]] }}" target="_blank" rel="noopener" aria-label="{{ s[1] }}">{{ icon(s[0]) }}</a></li>
+        {%- endif %}{% endfor %}
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="footer-h">Sundays</h2>
+      {%- for s in site.services %}
+      <p><strong>{{ s.day }}, {{ s.time }}</strong><br>{{ s.place }}</p>
+      {%- endfor %}
+      <p>{{ site.address.street }}<br>{{ site.address.suburb }}</p>
+      <p><a class="link-arrow" href="{{ site.address.map_link }}" target="_blank" rel="noopener">Get directions {{ icon("arrow") }}</a></p>
+    </div>
+
+    <div>
+      <h2 class="footer-h">Get in touch</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.phone %}<br><a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a>{% endif %}</p>
+      {%- if site.livestream_url %}
+      <p><a class="link-arrow" href="{{ site.livestream_url }}" target="_blank" rel="noopener">Watch the livestream {{ icon("arrow") }}</a></p>
+      {%- endif %}
+    </div>
+
+    <div>
+      <h2 class="footer-h">Explore</h2>
+      <ul class="footer-links">
+        {%- for l in navigation.footer_links %}
+        <li><a href="{{ l.link }}">{{ l.label }}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap footer-base">
+    <p>{% if site.footer.denomination_link %}<a href="{{ site.footer.denomination_link }}" target="_blank" rel="noopener">{{ site.footer.denomination }}</a>{% else %}{{ site.footer.denomination }}{% endif %}</p>
+    <p>© {{ build.year }} {{ site.name }}</p>
+  </div>
+</footer>

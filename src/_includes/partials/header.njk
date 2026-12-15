@@ -1,0 +1,38 @@
+{%- from "partials/icons.njk" import icon -%}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="{{ site.name }}, home">{% include "partials/logo.svg" %}</a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        {%- for item in navigation.items %}
+        {%- set active = (page.url == item.link) %}
+        {%- for c in item.children %}{% if c.link == page.url %}{% set active = true %}{% endif %}{% endfor %}
+        <li class="nav-item{% if item.children and item.children.length %} has-sub{% endif %}{% if active %} is-active{% endif %}">
+          {%- if item.children and item.children.length %}
+          <button class="nav-link sub-toggle" type="button" aria-expanded="false">{{ item.label }}{{ icon("chevron", "icon chev") }}</button>
+          <ul class="sub">
+            {%- for c in item.children %}
+            <li><a href="{{ c.link }}"{% if page.url == c.link %} aria-current="page"{% endif %}>{{ c.label }}</a></li>
+            {%- endfor %}
+          </ul>
+          {%- else %}
+          <a class="nav-link" href="{{ item.link }}"{% if page.url == item.link %} aria-current="page"{% endif %}{% if item.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ item.label }}</a>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- if navigation.button and navigation.button.label %}
+      <a class="btn btn-primary nav-cta" href="{{ navigation.button.link }}"{% if navigation.button.link | isExternal %} target="_blank" rel="noopener"{% endif %}><span class="live-dot" aria-hidden="true"></span><span>{{ navigation.button.label }}</span></a>
+      {%- endif %}
+      <div class="nav-mobile-extra">
+        <p>{% for s in site.services %}{{ s.day }} {{ s.time }}{% if not loop.last %} · {% endif %}{% endfor %}<br>{{ site.address.venue }}</p>
+      </div>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+      <span class="menu-open">{{ icon("menu") }}<span class="sr">Open menu</span></span>
+      <span class="menu-close">{{ icon("close") }}<span class="sr">Close menu</span></span>
+    </button>
+  </div>
+</header>

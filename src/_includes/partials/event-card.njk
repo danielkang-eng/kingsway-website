@@ -1,0 +1,13 @@
+{#- One event in a list. Expects `ev` (an item from collections.events) -#}
+<li class="event" data-end="{{ (ev.data.end_date or ev.data.date) | isoDay }}">
+  <a class="event-link" href="{{ ev.url }}">
+    <div class="event-date" aria-hidden="true"><span class="event-day">{{ ev.data.date | dayNum }}</span><span class="event-month">{{ ev.data.date | monthShort }}</span></div>
+    {%- if ev.data.image %}<div class="event-img"><img src="{{ ev.data.image }}" alt="" loading="lazy"></div>{% endif %}
+    <div class="event-body">
+      {%- if ev.data.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
+      <h3>{{ ev.data.title }}</h3>
+      <p class="event-meta">{{ ev.data.date | dateMedium }}{% if ev.data.time %}, {{ ev.data.time }}{% endif %}{% if ev.data.location %} · {{ ev.data.location }}{% endif %}</p>
+      {%- if ev.data.summary %}<p class="event-summary">{{ ev.data.summary }}</p>{% endif %}
+    </div>
+  </a>
+</li>

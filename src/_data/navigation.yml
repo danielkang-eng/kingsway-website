@@ -1,0 +1,57 @@
+items:
+  - label: About
+    link: /about/
+    children:
+      - label: Who we are
+        link: /about/
+      - label: What we believe
+        link: /beliefs/
+      - label: Our team
+        link: /team/
+      - label: Contact us
+        link: /contact/
+  - label: Come along
+    link: /visit/
+    children:
+      - label: Plan your visit
+        link: /visit/
+      - label: Kids
+        link: /ministries/#kids
+      - label: Events
+        link: /events/
+  - label: Next steps
+    link: /jesus/
+    children:
+      - label: Who is Jesus?
+        link: /jesus/
+      - label: Get connected
+        link: /ministries/
+      - label: Need prayer?
+        link: /contact/#prayer-request
+  - label: Resources
+    link: /sermons/
+    children:
+      - label: Sermons
+        link: /sermons/
+      - label: Watch online
+        link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+  - label: Give
+    link: /give/
+
+button:
+  label: Watch live
+  link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+
+footer_links:
+  - label: Plan your visit
+    link: /visit/
+  - label: Who is Jesus?
+    link: /jesus/
+  - label: What we believe
+    link: /beliefs/
+  - label: Sermons
+    link: /sermons/
+  - label: Give
+    link: /give/
+  - label: Contact us
+    link: /contact/

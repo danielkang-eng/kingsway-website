@@ -1,0 +1,37 @@
+{#- CONTACT FORM: sends to the form service in Site settings, or opens an email if none is set -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap split split-form">
+    <div class="split-text">
+      {{ head(s) }}
+      <ul class="contact-list">
+        <li>{{ icon("email") }}<a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {%- if site.phone %}<li>{{ icon("phone") }}<a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a></li>{% endif %}
+        <li>{{ icon("pin") }}<span>{{ site.address.venue }}<br>{{ site.address.street }}, {{ site.address.suburb }}</span></li>
+        {%- if site.social.instagram %}<li>{{ icon("instagram") }}<a href="{{ site.social.instagram }}" target="_blank" rel="noopener">@{{ site.social.instagram | replace("https://www.instagram.com/", "") | replace("/", "") }}</a></li>{% endif %}
+      </ul>
+    </div>
+    <form class="form" data-contact-form data-email="{{ site.email }}"{% if site.form_endpoint %} action="{{ site.form_endpoint }}" method="POST"{% endif %}>
+      <div class="form-row">
+        <label>First name<input name="first_name" autocomplete="given-name" required></label>
+        <label>Last name<input name="last_name" autocomplete="family-name"></label>
+      </div>
+      <div class="form-row">
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label>
+      </div>
+      {%- if s.topics and s.topics.length %}
+      <label>What is it about?
+        <select name="topic">
+          {%- for t in s.topics %}<option>{{ t }}</option>{% endfor %}
+        </select>
+      </label>
+      {%- endif %}
+      <label>Message<textarea name="message" rows="6" required></textarea></label>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+      <div class="form-foot">
+        <button class="btn btn-primary" type="submit">{{ s.button_label or "Send message" }}</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>

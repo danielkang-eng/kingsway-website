@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+---
+{%- from "partials/icons.njk" import icon -%}
+<section class="hero hero-plain bg-mist">
+  <div class="mark-watermark" aria-hidden="true">{% include "partials/mark.svg" %}</div>
+  <div class="wrap hero-copy">
+    <p class="label"><a href="/events/">Events</a></p>
+    {%- if example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
+    <h1>{{ title }}</h1>
+    {%- if summary %}<div class="lede"><p>{{ summary }}</p></div>{% endif %}
+  </div>
+</section>
+<section class="sec bg-white">
+  <div class="wrap split split-event">
+    <div class="split-text">
+      {%- if image %}<figure class="split-media shape-rounded event-hero-img"><img src="{{ image }}" alt="{{ image_alt or '' }}"></figure>{% endif %}
+      <div class="prose">{{ content | safe }}</div>
+    </div>
+    <aside class="detail-card">
+      <h3>Details</h3>
+      <dl>
+        <div class="detail-row"><dt>When</dt><dd>{{ date | dateLong }}{% if end_date and (end_date | isoDay) != (date | isoDay) %} to {{ end_date | dateLong }}{% endif %}{% if time %}<br>{{ time }}{% endif %}</dd></div>
+        {%- if location %}<div class="detail-row"><dt>Where</dt><dd>{{ location }}</dd></div>{% endif %}
+        {%- if cost %}<div class="detail-row"><dt>Cost</dt><dd>{{ cost }}</dd></div>{% endif %}
+        {%- if contact %}<div class="detail-row"><dt>Contact</dt><dd>{{ contact }}</dd></div>{% endif %}
+      </dl>
+      {%- if signup_link %}
+      <div class="btns"><a class="btn btn-primary" href="{{ signup_link }}" target="_blank" rel="noopener"><span>{{ signup_label or "Register" }}</span></a></div>
+      {%- endif %}
+    </aside>
+  </div>
+</section>

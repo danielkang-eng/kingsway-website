@@ -1,0 +1,16 @@
+{#- STEPS: a short sequence, for example what happens when you arrive on Sunday -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s) }}
+    <ol class="steps">
+      {%- for st in s.steps %}
+      <li class="step">
+        <span class="step-icon">{{ icon(st.icon or "arrow") }}</span>
+        <h3>{{ st.title }}</h3>
+        {%- if st.text %}<div class="step-text">{{ st.text | md | safe }}</div>{% endif %}
+      </li>
+      {%- endfor %}
+    </ol>
+    {{ buttons(s.buttons, "on-dark" if dark else "") }}
+  </div>
+</section>

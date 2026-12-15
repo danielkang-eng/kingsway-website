@@ -1,0 +1,16 @@
+{#- TEXT AND PHOTO: text beside a photo. Photo shape: arch (like the logo window), rounded or wide -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap split{% if s.image_side == 'left' %} split-flip{% endif %}">
+    <div class="split-text">
+      {{ head(s) }}
+      {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+      {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    </div>
+    {%- if s.image %}
+    <figure class="split-media shape-{{ s.image_shape or 'arch' }}">
+      <img src="{{ s.image }}" alt="{{ s.image_alt or '' }}" loading="lazy" style="object-position: {{ s.image_position or 'center' }}">
+      {%- if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}
+    </figure>
+    {%- endif %}
+  </div>
+</section>

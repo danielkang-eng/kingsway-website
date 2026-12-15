@@ -1,0 +1,15 @@
+{#- WINDOW PHOTOS: four photos arranged like the four panes of the Kingsway window, beside text -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap split split-window{% if s.image_side == 'left' %} split-flip{% endif %}">
+    <div class="split-text">
+      {{ head(s) }}
+      {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+      {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    </div>
+    <div class="window" role="group" aria-label="Photos">
+      {%- for p in s.photos %}{% if loop.index <= 4 %}
+      <div class="pane"><img src="{{ p.image }}" alt="{{ p.alt or '' }}" loading="lazy" style="object-position: {{ p.position or 'center' }}"></div>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>

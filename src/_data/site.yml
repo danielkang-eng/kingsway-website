@@ -1,0 +1,58 @@
+name: Kingsway Evangelical Church
+short_name: Kingsway
+tagline: Love the King. Live His Way.
+description: Kingsway is a contemporary church in the Reformed evangelical tradition, meeting Sundays at 10am at Ermington West Public School. Young adults, families and children all call Kingsway home.
+url: https://www.kec.org.au
+share_image: /images/church-family.jpg
+
+email: admin@kec.org.au
+phone: ''
+
+address:
+  venue: Ermington West Public School
+  room: Main Hall
+  street: Vignes Street
+  suburb: Ermington NSW 2115
+  map_link: https://www.google.com/maps/search/?api=1&query=Ermington+West+Public+School+Vignes+Street+Ermington+NSW+2115
+  map_embed_query: Ermington West Public School, Vignes Street, Ermington NSW 2115
+
+services:
+  - name: Sunday service
+    day: Sundays
+    time: 10am
+    place: Main Hall, Ermington West Public School
+    note: About 90 minutes. Kids program runs at the same time.
+
+livestream_url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+
+social:
+  youtube: https://youtube.com/@kingswayevangelicalchurch
+  instagram: https://www.instagram.com/kingswayevangelical
+  facebook: https://www.facebook.com/kingswayevangelical
+  spotify: https://open.spotify.com/search/Kingsway%20Evangelical%20Church/podcastAndEpisodes
+  apple_podcasts: https://podcasts.apple.com/au/search?term=Kingsway%20Evangelical%20Church
+
+announcement:
+  show: false
+  text: Christmas Day service, 10am at Ermington West Public School
+  link_label: Find out more
+  link: /events/
+
+form_endpoint: ''
+
+footer:
+  blurb: A contemporary church in the Reformed evangelical tradition. Wherever you are with God, you are welcome here.
+  denomination: Kingsway is a member church of the Fellowship of Independent Evangelical Churches (FIEC).
+  denomination_link: https://www.fiec.org.au
+
+redirects:
+  - from: /about-us/
+    to: /about/
+  - from: /sunday/
+    to: /visit/
+  - from: /sermon-recordings/
+    to: /sermons/
+  - from: /pastoral-team/
+    to: /team/
+  - from: /contact-us/
+    to: /contact/

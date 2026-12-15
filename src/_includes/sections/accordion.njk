@@ -1,0 +1,14 @@
+{#- ACCORDION: questions and answers, or a long statement split into sections that open and close -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap split split-accordion">
+    <div class="split-text">{{ head(s) }}</div>
+    <div class="accordion">
+      {%- for it in s.items %}
+      <details{% if s.open_first and loop.first %} open{% endif %}>
+        <summary><span>{{ it.title }}</span>{{ icon("chevron", "icon chev") }}</summary>
+        <div class="prose">{{ it.body | md | safe }}</div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

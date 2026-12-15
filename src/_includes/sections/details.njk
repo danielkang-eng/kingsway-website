@@ -1,0 +1,21 @@
+{#- DETAILS CARD: text beside a card of labelled details (for example bank details) with copy buttons -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap split split-details">
+    <div class="split-text">
+      {{ head(s) }}
+      {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+    </div>
+    <div class="detail-card">
+      {%- if s.card_title %}<h3>{{ s.card_title }}</h3>{% endif %}
+      <dl>
+        {%- for r in s.rows %}
+        <div class="detail-row">
+          <dt>{{ r.label }}</dt>
+          <dd><span class="detail-value">{{ r.value }}</span>{% if r.copy %}<button class="copy-btn" type="button" data-copy="{{ r.value }}" aria-label="Copy {{ r.label }}">{{ icon("copy") }}<span>Copy</span></button>{% endif %}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+      {%- if s.note %}<div class="detail-note">{{ s.note | md | safe }}</div>{% endif %}
+    </div>
+  </div>
+</section>

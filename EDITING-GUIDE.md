@@ -1,0 +1,153 @@
+# Kingsway website: launch and editing guide
+
+## How it works
+
+- **GitHub** stores the website's files (free).
+- **Pages CMS** is the editor. Anyone you invite by email can sign in and change text, photos, pages, events and the menu, using simple forms. They don't need a GitHub account.
+- **GitHub Pages** publishes the website. Every time someone saves in Pages CMS, the site rebuilds and is live about a minute later.
+
+There is nothing to pay for. You keep the kec.org.au domain.
+
+---
+
+## Part 1: Launch (one time, about 45 minutes)
+
+### 1. Create a GitHub account and repository
+
+1. Go to github.com and sign up. Use a church address (for example admin@kec.org.au) so the account isn't tied to one person.
+2. Click **New repository**. Name it `kingsway-website`, choose **Public** (free GitHub Pages needs this, and everything in it is already public on the website), and click **Create repository**.
+3. On the empty repository page, click **uploading an existing file**. Unzip `kingsway-website.zip` and drag **everything inside the folder** onto the page, then click **Commit changes**.
+   - The folder contains hidden items (`.pages.yml` and the `.github` folder) that must be uploaded too. On a Mac, press **Cmd + Shift + .** in Finder to show them. On Windows, turn on **View > Show > Hidden items**.
+
+### 2. Turn on publishing
+
+1. In the repository, go to **Settings > Pages**.
+2. Under **Build and deployment > Source**, choose **GitHub Actions**.
+3. Go to the **Actions** tab and wait for the green tick (about a minute). Your site is now live at `https://<your-github-name>.github.io/kingsway-website/`. Check it over before moving the domain.
+
+### 3. Set up the editor
+
+1. Go to app.pagescms.org and **sign in with GitHub**.
+2. Follow the prompt to install the Pages CMS app on the `kingsway-website` repository.
+3. Open the project. You'll see **Pages**, **Events**, **Photos and files** and **Settings** in the sidebar.
+
+### 4. Invite other editors
+
+1. In Pages CMS, open **Collaborators** and click **Invite collaborator**.
+2. Enter their email addresses. They get a link, and can then sign in at app.pagescms.org (or kec.org.au/admin) with that email.
+
+Tip: invite yourself at a second email address first, so you can see exactly what other editors see.
+
+### 5. Make the contact form send email
+
+Until this is done, the contact form opens the visitor's own email app instead.
+
+1. Sign up for a free account at formspree.io using admin@kec.org.au.
+2. Create a new form. Copy its address (it looks like `https://formspree.io/f/abcdwxyz`).
+3. In Pages CMS, go to **Settings > Site settings** and paste it into **Contact form address**. Save.
+
+### 6. Move kec.org.au to the new site
+
+Do this last, once the leadership team is happy with the site.
+
+1. In GitHub, go to **Settings > Pages > Custom domain**, type `www.kec.org.au` and click **Save**.
+2. Log in to wherever kec.org.au's DNS is managed (if you bought the domain through Wix, it's in Wix under **Domains**). Change these records:
+   - **CNAME** for `www` pointing to `<your-github-name>.github.io`
+   - **A** records for `kec.org.au` (sometimes shown as `@`) pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`
+3. **Do not change or delete the MX or TXT records.** They control your church email (admin@, finance@ and so on).
+4. Back in GitHub Pages settings, wait for the domain check to pass, then tick **Enforce HTTPS**.
+5. Once the new site is working on kec.org.au, you can cancel the Wix site plan. If the domain is registered through Wix, keep paying for the domain itself (or transfer it to another registrar).
+
+Old addresses such as kec.org.au/about-us and /sunday automatically forward to the new pages.
+
+---
+
+## Part 2: Editing the site
+
+Sign in at **app.pagescms.org** (or go to **kec.org.au/admin**). Make your change and click **Save**. The site updates in about a minute.
+
+### What's where
+
+| To change | Go to |
+| --- | --- |
+| Service time, address, email, phone, social links | Settings > Site settings |
+| The bar across the top for Christmas, Easter and so on | Settings > Site settings > Announcement bar |
+| Menu and footer links | Settings > Menu |
+| Words, photos and buttons on a page | Pages > (the page) > Page sections |
+| Events | Events |
+| Upload photos or PDFs | Photos and files |
+
+### Pages are built from sections
+
+Each page is a stack of sections (bands across the page). In a page, under **Page sections**, you can:
+
+- **Edit** a section by opening it.
+- **Reorder** sections by dragging them.
+- **Add** a section and choose its kind.
+- **Remove** a section you don't need.
+
+The kinds of section:
+
+| Section | Good for |
+| --- | --- |
+| Banner (top of page) | The first thing on every page. Full-width photo, text beside an arched photo, or a plain colour band |
+| Service times and location | Sunday time and address, read from Site settings, plus extra items like kids or livestream |
+| Text | Headings and paragraphs |
+| Text and photo | Text beside a photo, in an arch (like the logo window) or a rectangle |
+| Text and four photos (window) | Four photos arranged like the panes of the Kingsway window |
+| Cards | A row of two to four cards, with or without photos |
+| People | Pastors, staff or leaders with photo, role and bio |
+| Big statement | One large line, like the vision or a Bible verse |
+| Call to action band | A heading with buttons, often at the bottom of a page |
+| Questions / fold-out sections | FAQs, or long text like the Statement of Beliefs |
+| Text and details card | Bank details with copy buttons |
+| Link buttons with icons | Spotify, Apple Podcasts and YouTube as a list, or the "Keep exploring" grid of tiles on the home page |
+| Steps | A short sequence, like "Your first Sunday, step by step" on the Sundays page |
+| Upcoming events | Lists events. Past events disappear on their own |
+| Contact form | The message form |
+| Location and map | Address, parking notes, a parking map and a Google map |
+| YouTube video | A video, playlist or the livestream |
+
+### Common jobs
+
+- **Add an event:** Events > New event. Fill in the name, date, time, place and a one-line summary. Add a photo if you have one. It appears on the home page and Events page, and drops off after the date.
+- **Christmas or Easter services:** Settings > Site settings > Announcement bar. Turn on **Show**, write the text, add a link, save. Turn it off afterwards.
+- **Change the service time:** Settings > Site settings > Services. This updates every page.
+- **Add a new page:** Pages > New page. Give it a title and a page address (for example `youth` makes kec.org.au/youth/). Add sections. Then add it to the menu in Settings > Menu.
+- **Hide a page without deleting it:** open the page and turn off **Published**.
+- **Link to part of a page:** give a section a **Section link name** (for example `kids`), then link to `/visit/#kids`.
+- **Link straight to a contact form topic:** add the topic after a `#`, in lower case with dashes. For example `/contact/#prayer-request` opens the form with "Prayer request" already chosen.
+
+### Links
+
+- A page on this site: start with a slash, like `/visit/` or `/give/`.
+- Another website: paste the full address, starting with `https://`.
+- An email: `mailto:admin@kec.org.au`.
+
+### Photos
+
+- Landscape photos about 2000 pixels wide work best for banners. Portraits (taller than wide) work best for people.
+- Phone photos are fine. Very large files (over 10 MB) are refused, so export a smaller copy if needed.
+- Fill in **Photo description** with a few words about what's in the photo, for people using screen readers.
+- If a photo crops badly, use **Photo focus point**: `top`, `center` or `center 30%` (smaller numbers show more of the top).
+- Check you have permission to share photos of people, especially children.
+
+### Brand
+
+Colours and fonts are built in, so you can't break the brand by editing. Background colours are limited to the palette from the brand review (white, warm white, mist, sand, slate, deep blue). Keep to the supplied logo files in `src/assets/logo`.
+
+---
+
+## Before launch: please check
+
+- **Example events:** the three events are examples (they show an "Example" tag). Delete them or replace them with real ones.
+- **Ministries page:** the Young adults, Growth groups and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them.
+- **New wording to approve:** most text is carried over from the current site. These parts are new and need checking by the pastors: the **Who is Jesus?** page, the descriptions under **Love the King** and **Live His Way** on the About page, the line "Wherever you are with God, you're welcome here" (home banner and footer), the card blurbs on the home page, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page (both use facts from the current site), the **Need prayer?** band, and the two **next step** cards (Exploring faith in Jesus? and Thinking of calling Kingsway home?). If you start an Explore or membership course, point those cards at it.
+- **Podcast links:** the Spotify and Apple Podcasts links currently open a search for "Kingsway Evangelical Church". Replace them with your show's direct links in Settings > Site settings, and on the Home and Sermons pages.
+- **Phone number:** add one in Site settings if you'd like it shown.
+- **Contact form:** set up Formspree (Part 1, step 5).
+- **Safe ministry:** many FIEC churches (including Hunter Bible Church and EV Church) have a Safe Ministry page. You may want to add one.
+
+## For a developer
+
+Technical notes are in `README.md`. Content lives in `src/pages`, `src/events` and `src/_data`. The section designs are in `src/_includes/sections`, and the editor's fields are defined in `.pages.yml`. If you add a new kind of section, add both a template and a block in `.pages.yml`.

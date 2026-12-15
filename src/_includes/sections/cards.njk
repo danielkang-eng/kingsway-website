@@ -1,0 +1,23 @@
+{#- CARDS: a row of cards, with or without photos -#}
+{%- set cstyle = s.style or "photo" -%}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s) }}
+    <ul class="cards cols-{{ s.columns or 3 }} cards-{{ cstyle }}">
+      {%- for c in s.items %}
+      <li class="card"{% if c.anchor %} id="{{ c.anchor }}"{% endif %}>
+        {%- if c.image and cstyle == "photo" %}
+        <div class="card-img"><img src="{{ c.image }}" alt="{{ c.image_alt or '' }}" loading="lazy"></div>
+        {%- endif %}
+        <div class="card-body">
+          {%- if c.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
+          {%- if c.title %}<h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>{% endif %}
+          {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
+          {%- if c.link %}<span class="link-arrow" aria-hidden="true">{{ c.link_label or "Find out more" }} {{ icon("arrow") }}</span>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    {{ buttons(s.buttons, "center-btns" + (" on-dark" if dark else "")) }}
+  </div>
+</section>

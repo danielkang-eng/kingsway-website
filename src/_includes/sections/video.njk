@@ -1,0 +1,13 @@
+{#- VIDEO: a YouTube video, playlist or the channel's livestream -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s) }}
+    <div class="video">
+      {%- if preview %}
+      <a class="embed-stand-in" href="{{ s.url }}" target="_blank" rel="noopener">{{ icon("play") }}<span>The YouTube player appears here on the live site</span></a>
+      {%- else %}
+      <iframe src="{{ s.url | youtubeEmbed }}" title="{{ s.heading or 'Video' }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      {%- endif %}
+    </div>
+  </div>
+</section>

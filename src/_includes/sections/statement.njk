@@ -1,0 +1,11 @@
+{#- STATEMENT: one big line, such as the vision or a Bible verse -#}
+{%- set bg = s.background or "slate" -%}
+<section class="sec statement bg-{{ bg }}{% if bg in ['slate','deep'] %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="mark-watermark" aria-hidden="true">{% include "partials/mark.svg" %}</div>
+  <div class="wrap">
+    {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+    <p class="statement-text">{{ s.text }}</p>
+    {%- if s.caption %}<p class="statement-caption">{{ s.caption }}</p>{% endif %}
+    {{ buttons(s.buttons, "on-dark" if bg in ['slate','deep'] else "") }}
+  </div>
+</section>

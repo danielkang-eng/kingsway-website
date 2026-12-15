@@ -1,0 +1,50 @@
+{%- from "partials/icons.njk" import icon -%}
+{%- set pageTitle = (title + " | " + site.name) if (title and page.url != "/") else (site.name + " | " + site.tagline) -%}
+{%- set pageDesc = description or site.description -%}
+{%- set shareImage = (hero_image or site.share_image) -%}
+<!DOCTYPE html>
+<html lang="en-AU"{% if preview %} data-preview{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ pageTitle }}</title>
+  {%- if preview %}
+  <meta name="claude:search" content="A preview of the redesigned Kingsway Evangelical Church website in Ermington: service times, plan your visit, beliefs, team, sermons, events, giving and contact pages. Navy, pale blue and sand colours with serif headings and the arched window logo.">
+  {%- endif %}
+  <meta name="description" content="{{ pageDesc }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ pageDesc }}">
+  <meta property="og:image" content="{{ site.url }}{{ shareImage }}">
+  <meta name="theme-color" content="#14202B">
+  <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Church","name":{{ site.name | dump | safe }},"url":{{ site.url | dump | safe }},"email":{{ site.email | dump | safe }},"address":{"@type":"PostalAddress","streetAddress":{{ (site.address.venue + ", " + site.address.street) | dump | safe }},"addressLocality":"Ermington","addressRegion":"NSW","postalCode":"2115","addressCountry":"AU"}}</script>
+</head>
+<body class="page-{{ slug or 'other' }}">
+  <a class="skip" href="#main">Skip to content</a>
+
+  {%- if site.announcement and site.announcement.show %}
+  <div class="announce">
+    <div class="wrap">
+      <p>{{ site.announcement.text }}{% if site.announcement.link %} <a href="{{ site.announcement.link }}">{{ site.announcement.link_label or "Find out more" }}</a>{% endif %}</p>
+    </div>
+  </div>
+  {%- endif %}
+
+  {% include "partials/header.njk" %}
+
+  <main id="main">
+    {{ content | safe }}
+  </main>
+
+  {% include "partials/footer.njk" %}
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

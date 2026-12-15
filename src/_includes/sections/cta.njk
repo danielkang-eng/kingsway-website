@@ -1,0 +1,14 @@
+{#- CALL TO ACTION: a band with a heading and buttons, with an optional background photo -#}
+{%- set bg = s.background or "sand" -%}
+{%- set ondark = s.image or bg in ['slate','deep'] -%}
+<section class="sec cta bg-{{ bg }}{% if ondark %} on-dark{% endif %}{% if s.image %} cta-photo{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  {%- if s.image %}<img class="cta-bg" src="{{ s.image }}" alt="" loading="lazy"><div class="hero-shade" aria-hidden="true"></div>{% endif %}
+  <div class="wrap cta-inner">
+    <div>
+      {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+      {%- if s.heading %}<h2>{{ s.heading }}</h2>{% endif %}
+      {%- if s.text %}<div class="intro">{{ s.text | md | safe }}</div>{% endif %}
+    </div>
+    {{ buttons(s.buttons, "on-dark" if ondark else "") }}
+  </div>
+</section>

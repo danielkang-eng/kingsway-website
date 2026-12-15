@@ -1,0 +1,18 @@
+{#- LINKS: big links with icons. Layout "list" sits beside the heading; "grid" is a grid of tiles under it. -#}
+{%- set grid = s.layout == "grid" -%}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap{% if not grid %} split split-links{% endif %}">
+    {%- if grid %}{{ head(s) }}{% else %}<div class="split-text">{{ head(s) }}</div>{% endif %}
+    <ul class="link-list{% if grid %} link-grid{% endif %}">
+      {%- for l in s.links %}
+      <li>
+        <a class="link-tile" href="{{ l.url }}"{% if l.url | isExternal %} target="_blank" rel="noopener"{% endif %}>
+          <span class="link-icon">{{ icon(l.icon or "arrow") }}</span>
+          <span class="link-copy"><span class="link-label">{{ l.label }}</span>{% if l.text %}<span class="link-text">{{ l.text }}</span>{% endif %}</span>
+          {{ icon("external" if (l.url | isExternal) else "arrow", "icon link-go") }}
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

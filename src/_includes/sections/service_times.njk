@@ -1,0 +1,26 @@
+{#- SERVICE TIMES: reads service times and address from Site settings, plus any extra items added on the page -#}
+<section class="sec sec-tight bg-{{ s.background or 'mist' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    {{ head(s, "sec-head-row") }}
+    <ul class="facts">
+      {%- for sv in site.services %}
+      <li class="fact">
+        {{ icon("clock") }}
+        <div><p class="fact-title">{{ sv.day }}, {{ sv.time }}</p><p>{{ sv.note or sv.name }}</p></div>
+      </li>
+      {%- endfor %}
+      <li class="fact">
+        {{ icon("pin") }}
+        <div><p class="fact-title">{{ site.address.venue }}</p><p>{{ site.address.room }}{% if site.address.room %}, {% endif %}{{ site.address.street }}, {{ site.address.suburb }}</p>
+        <a class="link-arrow" href="{{ site.address.map_link }}" target="_blank" rel="noopener">Directions {{ icon("arrow") }}</a></div>
+      </li>
+      {%- for it in s.items %}
+      <li class="fact">
+        {{ icon(it.icon or "arrow") }}
+        <div><p class="fact-title">{{ it.title }}</p>{% if it.text %}<p>{{ it.text }}</p>{% endif %}
+        {%- if it.link %}<a class="link-arrow" href="{{ it.link }}"{% if it.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ it.link_label or "Find out more" }} {{ icon("arrow") }}</a>{% endif %}</div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

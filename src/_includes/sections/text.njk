@@ -1,0 +1,10 @@
+{#- TEXT: heading and formatted text -#}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap {% if s.align == 'center' %}center{% endif %}">
+    <div class="text-block{% if s.width == 'wide' %} text-wide{% endif %}">
+      {{ head(s) }}
+      {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+      {{ buttons(s.buttons, "on-dark" if dark else "") }}
+    </div>
+  </div>
+</section>
