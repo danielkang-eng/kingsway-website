@@ -179,7 +179,9 @@ The website is written for someone who has never been to Kingsway, and may never
 ## Before launch: please check
 
 - **Example events:** the three events are examples (they show an "Example" tag). Delete them or replace them with real ones.
-- **Church life page** (this replaced the Ministries page, and `/ministries/` now goes there): the Young adults, Youth and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them.
+- **Church life pages** (set up like Cross & Crown's Church Life menu): Church life (the overview), Growth groups, Discipleship triplets, Kids, Serving one another, Baptism and Care and support. The cards marked "Example" are placeholders: write the real details and turn off **Show an "Example" tag**, or delete them. Discipleship triplets, Baptism and Care and support are whole example pages: rewrite them, rename them for a ministry you do have, or turn off **Published** and take them out of the menu (Settings > Menu). On a finished page, turn off **Show "example page" note**.
+- **Care and support page:** the help numbers (000, Lifeline 13 11 14 and 1800RESPECT 1800 737 732) are real national services. Check you're happy with them, and add who to contact at Kingsway.
+- **Policies page** (Resources > Policies, and in the footer): six example policies. For each one, upload the document in **Photos and files** (PDFs are fine) and paste its address into the card's **Link**, or paste a Google Drive link. Then turn off the "Example" tag. Delete any you don't have.
 - **Take your next step page:** the steps are Sundays, then **Belong** (the membership course, after about six months), growth groups (four terms a year) and serving on a ministry team. Add Belong dates or more detail about the teams when you have them.
 - **Resources page:** the three reading cards are examples. Add a reading plan and book recommendations, or delete the section.
 - **Contact form topics:** "Growth groups", "Serving on a team" and "Belong (membership course)" open from the next step buttons. Make sure someone follows up on each. (Prayer requests were taken off the site.)

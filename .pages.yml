@@ -103,6 +103,7 @@ components:
         - { value: globe, label: Globe }
         - { value: music, label: Music }
         - { value: camera, label: Camera }
+        - { value: check, label: Tick }
         - { value: play, label: Play }
         - { value: youtube, label: YouTube }
         - { value: spotify, label: Spotify }
@@ -622,6 +623,7 @@ content:
           message: Use lower case letters, numbers and dashes only
       - { name: description, type: text, label: Description for Google, description: One or two sentences that appear in search results and when the page is shared. }
       - { name: published, type: boolean, label: Published, default: true, description: Turn off to hide the page from the website without deleting it. }
+      - { name: placeholder, type: boolean, label: Show "example page" note, default: false, description: Shows a note under the banner saying the page still has example wording. Turn off once you've written your own. }
       - name: sections
         label: Page sections
         description: Add, remove and drag sections into order. Each section is a band across the page.

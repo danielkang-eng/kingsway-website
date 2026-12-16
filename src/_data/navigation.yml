@@ -26,12 +26,20 @@ items:
 - label: Church life
   link: /church-life/
   children:
-  - label: Growth groups
-    link: /church-life/#growth-groups
-  - label: Kids
-    link: /church-life/#kids
   - label: Events
     link: /events/
+  - label: Growth groups
+    link: /growth-groups/
+  - label: Discipleship triplets
+    link: /triplets/
+  - label: Kids
+    link: /kids/
+  - label: Serving one another
+    link: /serve/
+  - label: Baptism
+    link: /baptism/
+  - label: Care and support
+    link: /care/
 - label: Take your next step
   link: /next-steps/
   children:
@@ -40,9 +48,9 @@ items:
   - label: Belong
     link: /next-steps/#belong
   - label: Growth groups
-    link: /next-steps/#growth-groups
+    link: /growth-groups/
   - label: Serve on a team
-    link: /next-steps/#serve
+    link: /serve/
 - label: Resources
   link: /resources/
   children:
@@ -54,6 +62,8 @@ items:
     link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/videos
   - label: Watch live
     link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+  - label: Policies
+    link: /policies/
 - label: Give
   link: /give/
 button:
@@ -74,6 +84,8 @@ footer_links:
   link: /sermons/
 - label: Resources
   link: /resources/
+- label: Policies
+  link: /policies/
 - label: Give
   link: /give/
 - label: Contact us

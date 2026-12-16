@@ -635,3 +635,7 @@ a.link-arrow:hover .icon, .card:hover .link-arrow .icon { transform: translateX(
 .map-wide figcaption { margin-top: 14px; }
 .map-tap { display: none; }
 @media (max-width: 800px) { .loc-wide-top { grid-template-columns: 1fr; align-items: start; } .map-tap { display: inline; } }
+
+/* Note on pages that still hold example wording */
+.placeholder-note { background: #FBF3E4; border-bottom: 1px solid #EADBC0; color: #5E4B2E; font-size: 15px; padding: 14px 0; }
+.placeholder-note .example-tag { margin: 0 10px 0 0; background: #fff; vertical-align: middle; }

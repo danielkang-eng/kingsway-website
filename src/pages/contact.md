@@ -19,6 +19,8 @@ sections:
       - Growth groups
       - Serving on a team
       - Belong (membership course)
+      - Baptism
+      - Care and support
       - Something else
     background: white
   - type: location

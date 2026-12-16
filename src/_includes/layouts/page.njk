@@ -7,6 +7,9 @@ layout: layouts/base.njk
 {%- for s in sections -%}
 {%- set dark = s.background in ["slate", "deep"] -%}
 {% include "sections/" + s.type + ".njk" ignore missing %}
+{%- if loop.first and placeholder %}
+<div class="placeholder-note"><div class="wrap"><span class="example-tag">Example page</span> This page has example wording for you to replace in Pages CMS. Turn off <strong>Show "example page" note</strong> when it's ready.</div></div>
+{%- endif %}
 {%- endfor -%}
 {%- if content | trim %}
 <section class="sec bg-white">
