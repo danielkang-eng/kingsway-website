@@ -9,7 +9,7 @@ summary: >-
   give thanks for the precious gift of His son, and stick around after for a
   catered lunch buffet.
 signup_label: Register
-example: true
+example: false
 published: true
 ---
 This is an example event, so you can see how events look. Replace it with a real event, or delete it.
