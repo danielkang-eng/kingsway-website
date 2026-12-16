@@ -16,6 +16,9 @@ sections:
   - General question
   - Visiting on Sunday
   - Kids program
+  - Growth groups
+  - Serving on a team
+  - Becoming a member
   - Prayer request
   - Something else
   background: white

@@ -8,8 +8,8 @@ sections:
   label: Sundays at Kingsway
   heading: Plan your visit
   text: Coming for the first time? We'd love to meet you. Here's everything you need to know, so you can walk in feeling at home.
-  image: /images/after-church.jpg
-  image_alt: People chatting outside the hall after church
+  image: /images/img-4790.jpg
+  image_alt: The Kingsway welcome desk and banner in the school hall foyer
   background: mist
   buttons:
   - label: Get directions
@@ -18,6 +18,7 @@ sections:
   - label: Ask us anything
     link: /contact/
     style: secondary
+  image_position: center 60%
 - type: service_times
   background: white
   items:
@@ -70,6 +71,35 @@ sections:
     title: Come as you are
     text: You don't need to know anyone, bring anything or know what to do.
   background: white
+  anchor: what-to-expect
+- type: gallery
+  label: A Sunday at Kingsway
+  heading: Here's what a Sunday looks like
+  layout: grid
+  photos:
+  - image: /images/img-4613.jpg
+    alt: The Kingsway banner on the gate of Ermington West Public School
+    caption: Look for our banner on the school gate
+    position: center 55%
+  - image: /images/img-4423.jpg
+    alt: Two volunteers smiling at the welcome desk
+    caption: Say hello at the welcome desk
+    position: center 65%
+  - image: /images/img-4442.jpg
+    alt: People chatting in their seats in the hall
+    caption: Grab a seat and meet people
+    position: center 70%
+  - image: /images/img-6029.jpg
+    alt: The church standing to sing
+    caption: Sing together
+  - image: /images/img-4303.jpg
+    alt: A talk from the stage, with the Kingsway banner behind
+    caption: Hear from the Bible
+  - image: /images/58cefbdf-f375-4d86-ad8c-f6e0fa695ed3.jpg
+    alt: Kids and leaders doing the actions to a song
+    caption: Kids have their own program
+    position: 30% center
+  background: paper
 - type: text_image
   anchor: kids
   label: Kids program
@@ -78,11 +108,12 @@ sections:
     Kids are a big part of our church family. Every Sunday at 10am, they have their own program where they get to know God in a fun, safe place.
 
     When you arrive, check in at the Main Hall desk. The team there will show you the way to the kids room before you head into the service.
-  image: /images/kids-program.jpg
-  image_alt: Children and leaders in the kids program room
+  image: /images/img-9284.jpg
+  image_alt: Kids round the tables with their teacher
   image_shape: arch
   image_side: left
   background: mist
+  image_position: center 60%
 - type: location
   anchor: parking
   label: Getting here

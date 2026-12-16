@@ -7,9 +7,9 @@ media:
     icon: Image01
     input: src/images
     output: /images
-    categories: [image, document]
+    categories: [image, document, video]
     rename: safe
-    maxsize: 10MB
+    maxsize: 30MB
 
 components:
   # ---- Reusable fields ----
@@ -102,6 +102,7 @@ components:
         - { value: gift, label: Gift }
         - { value: globe, label: Globe }
         - { value: music, label: Music }
+        - { value: camera, label: Camera }
         - { value: play, label: Play }
         - { value: youtube, label: YouTube }
         - { value: spotify, label: Spotify }
@@ -139,6 +140,20 @@ components:
       - { name: image, type: image, label: Photo }
       - { name: image_alt, component: image_alt }
       - { name: image_position, component: image_position }
+      - name: video
+        type: file
+        label: Background video (optional)
+        description: Full-width photo style only. A short silent MP4 that loops over the photo. The photo shows while it loads, and for anyone who has asked their device for less motion. Keep it under about 10 MB.
+        options:
+          extensions: [mp4, webm]
+      - name: video_position
+        type: string
+        label: Video focus point
+        description: Optional. Like the photo focus point, for the video. For example "center" or "center 40%".
+      - name: video_loop_end
+        type: number
+        label: Loop the video before (seconds)
+        description: Optional. Start the video again at this point, for example to skip an end card with words. Leave empty to play the whole video.
       - { name: buttons, component: button, list: true, label: Buttons }
       - { name: background, component: background, description: For the split and colour band styles. }
       - { name: anchor, component: anchor }
@@ -251,6 +266,36 @@ components:
           values:
             - { value: right, label: Right }
             - { value: left, label: Left }
+      - { name: background, component: background, default: white }
+      - { name: anchor, component: anchor }
+
+  gallery_block:
+    label: Photo gallery
+    type: object
+    fields:
+      - { name: label, component: label }
+      - { name: heading, component: heading }
+      - { name: intro, component: intro }
+      - { name: align, component: head_align }
+      - name: layout
+        type: select
+        label: Layout
+        default: mosaic
+        options:
+          values:
+            - { value: mosaic, label: Mosaic (one big photo, then smaller and wide ones) }
+            - { value: grid, label: Even grid }
+      - name: photos
+        type: object
+        list: true
+        label: Photos
+        description: Mosaic looks best with 7 photos (or 14). Choose photos that show people, so visitors can picture themselves here.
+        fields:
+          - { name: image, type: image, label: Photo }
+          - { name: alt, component: image_alt }
+          - { name: caption, type: string, label: Caption, description: Optional. A few words shown on the photo. }
+          - { name: position, component: image_position }
+      - { name: buttons, component: button, list: true, label: Buttons }
       - { name: background, component: background, default: white }
       - { name: anchor, component: anchor }
 
@@ -578,6 +623,7 @@ content:
           - { name: text, component: text_block }
           - { name: text_image, component: text_image_block }
           - { name: window, component: window_block }
+          - { name: gallery, component: gallery_block }
           - { name: cards, component: cards_block }
           - { name: people, component: people_block }
           - { name: statement, component: statement_block }

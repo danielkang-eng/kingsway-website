@@ -90,11 +90,12 @@ The kinds of section:
 
 | Section | Good for |
 | --- | --- |
-| Banner (top of page) | The first thing on every page. Full-width photo (tall, short or full screen with a scroll-down arrow), text beside an arched photo, or a plain colour band. Over a full-width photo, the menu turns see-through and goes white when you scroll |
+| Banner (top of page) | The first thing on every page. Full-width photo (tall, short or full screen with a scroll-down arrow), text beside an arched photo, or a plain colour band. Over a full-width photo, the menu turns see-through and goes white when you scroll. A full-width photo banner can also play a short silent video over the photo (see **Banner video** below) |
 | Service times and location | Sunday time and address, read from Site settings, plus extra items like kids or livestream |
 | Text | Headings and paragraphs |
 | Text and photo | Text beside a photo, in an arch (like the logo window) or a rectangle |
 | Text and four photos (window) | Four photos arranged like the panes of the Kingsway window |
+| Photo gallery | Lots of photos at once, to show what church life looks like. **Mosaic** makes the first photo big and the 6th and 7th wide, so it looks best with 7 or 14 photos. **Even grid** puts them in neat rows of three, and works well with captions |
 | Cards | A row of two to four cards: with photos, with words on the photo, as coloured panels, or outlined. Cards can have an icon |
 | People | Pastors, staff or leaders with photo, role and bio |
 | Big statement | One large line, like the vision or a Bible verse |
@@ -119,6 +120,7 @@ Most sections also have **Heading alignment**, to centre the heading.
 - **Add a new page:** Pages > New page. Give it a title and a page address (for example `youth` makes kec.org.au/youth/). Add sections. Then add it to the menu in Settings > Menu.
 - **Hide a page without deleting it:** open the page and turn off **Published**.
 - **Link to part of a page:** give a section a **Section link name** (for example `kids`), then link to `/visit/#kids`.
+- **Change the photos in a gallery:** open the Photo gallery section, then add, remove or drag photos. Pick photos of people doing things together, so newcomers can picture themselves here.
 - **Link straight to a contact form topic:** add the topic after a `#`, in lower case with dashes. For example `/contact/#prayer-request` opens the form with "Prayer request" already chosen.
 
 ### Links
@@ -129,11 +131,23 @@ Most sections also have **Heading alignment**, to centre the heading.
 
 ### Photos
 
-- Landscape photos about 2000 pixels wide work best for banners. Portraits (taller than wide) work best for people.
-- Phone photos are fine. Very large files (over 10 MB) are refused, so export a smaller copy if needed.
+- Landscape photos about 2000 pixels wide work best for banners. Portraits (taller than wide) work best for people, and in the arched photo shapes.
+- Phone photos are fine, but full-size ones (3 to 5 MB) make pages slow on phones. If you can, export a copy about 2000 pixels wide before uploading.
+- **Phone photos record where they were taken.** The site is public, so before uploading a photo taken at someone's home, remove its location (on iPhone: Share > Options > turn off Location; on Android: in the photo's details, remove the location).
+- Very large files (over 30 MB) are refused.
 - Fill in **Photo description** with a few words about what's in the photo, for people using screen readers.
 - If a photo crops badly, use **Photo focus point**: `top`, `center` or `center 30%` (smaller numbers show more of the top).
 - Check you have permission to share photos of people, especially children.
+
+### Banner video
+
+The home page banner can play a short, silent video of church life over the banner photo, like Grace City and Cross & Crown.
+
+1. Upload the video (an MP4) in **Photos and files**. Keep it short (20 to 30 seconds) and under about 10 MB.
+2. Open Pages > Home > the Banner section, and choose it under **Background video**.
+3. If the video ends on a card with words, put the second it starts in **Loop the video before**, so the words don't sit behind the banner heading. For the Kingsway photo montage, that's `24.6`.
+
+The banner photo shows while the video loads, and for anyone whose phone or computer is set to reduce motion or save data. A small pause button appears in the corner of the banner.
 
 ### Brand
 
@@ -156,7 +170,10 @@ The website is written for someone who has never been to Kingsway, and may never
 ## Before launch: please check
 
 - **Example events:** the three events are examples (they show an "Example" tag). Delete them or replace them with real ones.
-- **Ministries page:** the Young adults, Growth groups and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them.
+- **Church life page** (this replaced the Ministries page, and `/ministries/` now goes there): the Young adults, Youth and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them. Check the Growth groups and Life together wording, and add when and where groups meet if you'd like.
+- **Take your next step page:** check the five steps and the **Make Kingsway home** (membership) wording, so they match how you actually welcome people into membership.
+- **Resources page:** the three reading cards are examples. Add a reading plan and book recommendations, or delete the section.
+- **New contact form topics:** "Growth groups", "Serving on a team" and "Becoming a member" were added so the next step buttons open the right topic. Make sure someone follows up on each.
 - **New wording to approve:** the wording across the site has been rewritten to be warmer and easier for newcomers, using the facts from the current site. The pastors should read it through, especially the **Who is Jesus?** page, **What kind of church are we?** on the About page, the descriptions under **Love the King** and **Live His Way**, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page, the **How can we pray for you?** band, and the two **next step** cards. The Statement of Beliefs and the pastors' bios are unchanged. If you start an Explore or membership course, point the next step cards at it.
 - **Podcast links:** the Spotify and Apple Podcasts links currently open a search for "Kingsway Evangelical Church". Replace them with your show's direct links in Settings > Site settings, and on the Home and Sermons pages.
 - **Phone number:** add one in Site settings if you'd like it shown.

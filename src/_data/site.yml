@@ -56,3 +56,5 @@ redirects:
     to: /team/
   - from: /contact-us/
     to: /contact/
+  - from: /ministries/
+    to: /church-life/

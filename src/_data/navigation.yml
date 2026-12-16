@@ -1,57 +1,84 @@
 items:
-  - label: About
+- label: About
+  link: /about/
+  children:
+  - label: Who we are
     link: /about/
-    children:
-      - label: Who we are
-        link: /about/
-      - label: What we believe
-        link: /beliefs/
-      - label: Our team
-        link: /team/
-      - label: Contact us
-        link: /contact/
-  - label: Come along
+  - label: What we believe
+    link: /beliefs/
+  - label: Our team
+    link: /team/
+  - label: Contact us
+    link: /contact/
+- label: Sundays
+  link: /visit/
+  children:
+  - label: Plan your visit
     link: /visit/
-    children:
-      - label: Plan your visit
-        link: /visit/
-      - label: Kids
-        link: /ministries/#kids
-      - label: Events
-        link: /events/
-  - label: Next steps
+  - label: What to expect
+    link: /visit/#what-to-expect
+  - label: Kids on Sundays
+    link: /visit/#kids
+  - label: Watch online
+    link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+- label: Church life
+  link: /church-life/
+  children:
+  - label: Growth groups
+    link: /church-life/#growth-groups
+  - label: Kids
+    link: /church-life/#kids
+  - label: Life together
+    link: /church-life/#life-together
+  - label: Photos
+    link: /church-life/#photos
+  - label: Events
+    link: /events/
+- label: Take your next step
+  link: /next-steps/
+  children:
+  - label: All next steps
+    link: /next-steps/
+  - label: Who is Jesus?
     link: /jesus/
-    children:
-      - label: Who is Jesus?
-        link: /jesus/
-      - label: Get connected
-        link: /ministries/
-      - label: Need prayer?
-        link: /contact/#prayer-request
-  - label: Resources
+  - label: Serve with us
+    link: /next-steps/#serve
+  - label: Make Kingsway home
+    link: /next-steps/#membership
+  - label: Need prayer?
+    link: /contact/#prayer-request
+- label: Resources
+  link: /resources/
+  children:
+  - label: All resources
+    link: /resources/
+  - label: Sermons
     link: /sermons/
-    children:
-      - label: Sermons
-        link: /sermons/
-      - label: Watch online
-        link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
-  - label: Give
-    link: /give/
-
+  - label: Past services
+    link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/videos
+  - label: Watch live
+    link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+- label: Give
+  link: /give/
 button:
   label: Watch live
   link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
-
 footer_links:
-  - label: Plan your visit
-    link: /visit/
-  - label: Who is Jesus?
-    link: /jesus/
-  - label: What we believe
-    link: /beliefs/
-  - label: Sermons
-    link: /sermons/
-  - label: Give
-    link: /give/
-  - label: Contact us
-    link: /contact/
+- label: Plan your visit
+  link: /visit/
+- label: Church life
+  link: /church-life/
+- label: Take your next step
+  link: /next-steps/
+- label: Who is Jesus?
+  link: /jesus/
+- label: What we believe
+  link: /beliefs/
+- label: Sermons
+  link: /sermons/
+- label: Resources
+  link: /resources/
+- label: Give
+  link: /give/
+- label: Contact us
+  link: /contact/

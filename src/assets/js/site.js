@@ -1,4 +1,4 @@
-// Small enhancements: mobile menu, dropdowns, copy buttons, past events, contact form.
+// Small enhancements: mobile menu, dropdowns, copy buttons, past events, contact form, banner video.
 (() => {
   const body = document.body;
 
@@ -127,5 +127,41 @@
       window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
       status.textContent = `Your email app should open now. If it doesn't, email us at ${form.dataset.email}.`;
     });
+  });
+  // Banner video: loads and plays only when the visitor hasn't asked for less motion
+  // or turned on data saver. Until then (and if it can't play) the banner photo shows.
+  document.querySelectorAll(".hero-video").forEach((video) => {
+    const hero = video.closest(".hero");
+    const toggle = hero && hero.querySelector(".hero-video-toggle");
+    const calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const saver = navigator.connection && navigator.connection.saveData;
+    if (calm || saver) return;
+    const loopEnd = parseFloat(video.dataset.loopEnd);
+    if (loopEnd > 0) {
+      const check = () => { if (video.currentTime >= loopEnd) video.currentTime = 0; };
+      if ("requestVideoFrameCallback" in video) {
+        const tick = () => { check(); video.requestVideoFrameCallback(tick); };
+        video.requestVideoFrameCallback(tick);
+      } else {
+        video.addEventListener("timeupdate", check);
+      }
+    }
+    video.addEventListener("playing", () => {
+      hero.classList.add("video-on");
+      if (toggle) toggle.hidden = false;
+    }, { once: true });
+    const started = video.play();
+    if (started && started.catch) started.catch(() => {});
+    if (toggle) {
+      toggle.addEventListener("click", () => {
+        if (video.paused) {
+          video.play();
+          toggle.classList.remove("is-paused");
+        } else {
+          video.pause();
+          toggle.classList.add("is-paused");
+        }
+      });
+    }
   });
 })();

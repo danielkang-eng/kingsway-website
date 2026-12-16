@@ -24,15 +24,15 @@ sections:
   items:
   - use_service_time: true
     text: Kids have their own program during the service.
-    image: /images/60d92aac-d36e-4e0c-b05f-9debb15d91f1.jpg
-    image_alt: The Kingsway church family gathered in the hall
+    image: /images/img-6029.jpg
+    image_alt: The church standing to sing on a Sunday morning
     link: /visit/
     link_label: Plan your visit
   - title: Watch online
     subtitle: Live on YouTube
     text: Join us from home, every Sunday at 10am.
-    image: /images/sunday-service.jpg
-    image_alt: The congregation singing on a Sunday
+    image: /images/img-4303.jpg
+    image_alt: A Sunday talk in the school hall, with the Kingsway banner on the stage
     link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
     link_label: Watch live
   height: normal
@@ -44,22 +44,25 @@ sections:
   items:
   - title: First time visiting?
     text: Find out what happens on a Sunday, where to park and what to expect when you arrive.
-    image: /images/after-church.jpg
+    image: /images/img-4423.jpg
     link: /visit/
     link_label: Plan your visit
     example: false
+    image_alt: Two smiling volunteers at the Kingsway welcome desk
   - title: Curious about Jesus?
     text: Jesus is at the heart of everything we do. Find out who he is and why he matters.
-    image: /images/sunday-service.jpg
+    image: /images/img-0859.jpg
     link: /jesus/
     link_label: Start exploring
     example: false
+    image_alt: A full hall listening to a Bible talk
   - title: Bringing the kids?
     text: Kids have their own program every Sunday, where they learn about God in a fun, safe place.
-    image: /images/kids-program.jpg
-    link: /ministries/#kids
+    image: /images/img-9284.jpg
+    link: /church-life/#kids
     link_label: About kids
     example: false
+    image_alt: Kids round the tables with their teacher
   background: white
   type: cards
   align: center
@@ -74,14 +77,17 @@ sections:
     link: /about/
     style: secondary
   photos:
-  - image: /images/c57bb42c-0e94-4030-910b-08e6dcafaa53.jpg
-    alt: Friends sharing a meal around a table
-  - image: /images/b57c860b-ac26-4d0f-ae68-b24824f24b7f.jpg
-    alt: The church family gathered on a sports court
-  - image: /images/96a24819-e3f3-4a86-af8a-dae4fe337747.jpg
-    alt: Friends chatting at a dinner table
+  - image: /images/img-4442.jpg
+    alt: People chatting in their seats before church
+    position: center 70%
   - image: /images/c6b02547-6125-406c-b371-c5f3d818784a.jpg
-    alt: A family and friends enjoying lunch together
+    alt: Friends and a little girl sharing lunch
+    position: center 35%
+  - image: /images/img-4507.jpg
+    alt: A growth group talking in a lounge room
+  - image: /images/img-4308.jpg
+    alt: The church family gathered on outdoor grass steps
+    position: center 60%
   image_side: right
   background: paper
   type: window
@@ -100,6 +106,35 @@ sections:
     link: /sermons/
     style: primary
   background: slate
+- type: gallery
+  label: Church life
+  heading: A glimpse of life at Kingsway
+  intro: Sundays, growth groups, shared meals and days out. This is what life together looks like.
+  align: center
+  layout: mosaic
+  photos:
+  - image: /images/48d48d60-8d71-4e33-9f7e-d50a0cb41d10.jpg
+    alt: The church family waving together in a hall
+    position: center 70%
+  - image: /images/58cefbdf-f375-4d86-ad8c-f6e0fa695ed3.jpg
+    alt: Kids and leaders doing the actions to a song
+  - image: /images/img-5436.jpg
+    alt: A group sitting in a circle, talking
+  - image: /images/img-5645.jpg
+    alt: People sharing lunch at outdoor tables
+  - image: /images/58f4ca2f-9b85-46c6-b643-4e9d251868fa.jpg
+    alt: A group of men outdoors on a sunny day
+  - image: /images/img-4474.jpg
+    alt: People lining up for lunch in the hall
+    position: center 65%
+  - image: /images/b57c860b-ac26-4d0f-ae68-b24824f24b7f.jpg
+    alt: The church family together on a sports court
+    position: center 65%
+  buttons:
+  - label: Explore church life
+    link: /church-life/
+    style: primary
+  background: paper
 - label: Keep exploring
   heading: Where would you like to start?
   layout: grid
@@ -124,10 +159,10 @@ sections:
     text: Catch up on Spotify, Apple Podcasts or YouTube.
     icon: apple_podcasts
     url: /sermons/
-  - label: Get connected
-    text: Find your place in the life of the church.
+  - label: Church life
+    text: Growth groups, kids, meals and more.
     icon: users
-    url: /ministries/
+    url: /church-life/
   background: white
   type: links
 - label: What's on
@@ -163,8 +198,8 @@ sections:
     example: false
   - title: Looking for a church home?
     text: We'd love to help you get to know Kingsway and find your place here. A great first step is a chat with one of our pastors.
-    link: /contact/
-    link_label: Get in touch
+    link: /next-steps/
+    link_label: Take your next step
     example: false
   background: mist
   type: cards

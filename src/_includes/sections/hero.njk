@@ -1,8 +1,14 @@
-{#- HERO: style = photo (full-width photo), split (text beside an arched photo) or plain (colour band) -#}
+{#- HERO: style = photo (full-width photo), split (text beside an arched photo) or plain (colour band).
+    A full-width photo banner can also play a silent looping video over the photo (field "video"). -#}
 {%- set style = s.style or ("photo" if s.image else "plain") -%}
 {%- if style == "photo" and s.image %}
-<section class="hero hero-photo{% if s.size == 'short' %} hero-short{% elif s.size == 'full' %} hero-full{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+{%- set heroVideo = s.video if (s.video and not preview) else "" %}
+<section class="hero hero-photo{% if s.size == 'short' %} hero-short{% elif s.size == 'full' %} hero-full{% endif %}{% if heroVideo %} has-video{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <img class="hero-bg" src="{{ s.image }}" alt="{{ s.image_alt or '' }}" style="object-position: {{ s.image_position or 'center' }}" fetchpriority="high">
+  {%- if heroVideo %}
+  {#- Silent background video. It only loads and plays when site.js says motion is welcome. -#}
+  <video class="hero-bg hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" style="object-position: {{ s.video_position or 'center' }}"{% if s.video_loop_end %} data-loop-end="{{ s.video_loop_end }}"{% endif %}><source src="{{ heroVideo }}"></video>
+  {%- endif %}
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
@@ -14,6 +20,12 @@
   </div>
   {%- if s.size == 'full' %}
   <a class="hero-cue" href="#after-banner" aria-label="Scroll down">{{ icon("chevron") }}</a>
+  {%- endif %}
+  {%- if heroVideo %}
+  <button class="hero-video-toggle" type="button" hidden>
+    <span class="show-pause">{{ icon("pause") }}<span class="sr-only">Pause the background video</span></span>
+    <span class="show-play">{{ icon("play") }}<span class="sr-only">Play the background video</span></span>
+  </button>
   {%- endif %}
 </section>
 {%- if s.size == 'full' %}<span id="after-banner"></span>{% endif %}

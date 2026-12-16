@@ -9,9 +9,9 @@ sections:
   label: About us
   heading: Who we are
   text: A church family in Ermington, centred on Jesus and shaped by the Bible.
-  image: /images/main-hall.jpg
-  image_alt: The congregation in the main hall
-  image_position: center 60%
+  image: /images/60d92aac-d36e-4e0c-b05f-9debb15d91f1.jpg
+  image_alt: The Kingsway church family together in a hall
+  image_position: center 68%
   type: hero
 - label: Our story
   heading: Where it all began
@@ -19,12 +19,13 @@ sections:
     Kingsway began in 2021, when about 50 people came together with a simple hope: to see the good news of the Christian faith (The Gospel) revive our generation.
 
     God has been kind to us since then. We've grown every year. We've seen people come to know Jesus, welcomed new brothers and sisters into our church family, and watched the good news of Jesus keep changing lives.
-  image: /images/church-family.jpg
-  image_alt: The Kingsway church family outdoors
+  image: /images/img-4310.jpg
+  image_alt: The church family sitting together on outdoor grass steps
   image_shape: arch
   image_side: right
   background: white
   type: text_image
+  image_position: center 60%
 - label: What kind of church are we?
   heading: Bible-teaching and Jesus-centred
   body: |-

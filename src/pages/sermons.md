@@ -9,8 +9,9 @@ sections:
   label: Sermons
   heading: Listen to our latest talks
   text: Missed a Sunday, or want to hear a talk again? Catch up wherever you are.
-  image: /images/sunday-service.jpg
-  image_alt: The congregation singing on a Sunday
+  image: /images/img-0859.jpg
+  image_alt: A full hall listening to a Sunday talk
+  image_position: center 60%
 - type: links
   label: Podcast
   heading: Listen any time
