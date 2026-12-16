@@ -569,6 +569,7 @@ components:
         options:
           values:
             - { value: standard, label: Text beside a parking map or map }
+            - { value: wide, label: Text above a big parking map }
             - { value: band, label: Full-width dark panel beside a big map }
       - { name: label, component: label }
       - { name: heading, component: heading }

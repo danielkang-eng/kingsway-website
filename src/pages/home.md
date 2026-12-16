@@ -44,9 +44,9 @@ sections:
       - image: /images/home-strip/09-kids-songs.jpg
         alt: Kids and leaders doing the actions to a song
         position: 25% 60%
-      - image: /images/home-strip/10-barbecue.jpg
-        alt: Sausages sizzling on the barbecue
-        position: 60% center
+      - image: /images/home-strip/10-lunch-table.jpg
+        alt: Friends serving themselves from a table of shared food
+        position: center 55%
       - image: /images/home-strip/11-church-outdoors.jpg
         alt: The church family gathered on outdoor grass steps
         position: center 60%
@@ -159,10 +159,10 @@ sections:
         text: Who is he, and why does he matter?
         icon: book
         url: /jesus/
-      - label: Need prayer?
-        text: Tell us what's going on. We'd love to pray for you.
-        icon: heart
-        url: /contact/#prayer-request
+      - label: Take your next step
+        text: Belong, growth groups and serving.
+        icon: compass
+        url: /next-steps/
       - label: Watch online
         text: Join us live on YouTube, Sundays at 10am.
         icon: play
@@ -189,15 +189,6 @@ sections:
         style: text
     background: paper
     type: events
-  - label: Prayer
-    heading: How can we pray for you?
-    text: Whatever you're facing, you don't have to face it alone. Let us know how we can pray for you.
-    buttons:
-      - label: Send a prayer request
-        link: /contact/#prayer-request
-        style: primary
-    background: sand
-    type: cta
   - label: Your next step
     heading: Wherever you're at, there's a next step
     align: left
@@ -210,7 +201,7 @@ sections:
         link_label: Start exploring
         example: false
       - title: Looking for a church home?
-        text: We'd love to help you get to know Kingsway and find your place here. A great first step is a chat with one of our pastors.
+        text: Been coming for about six months? Try Belong, our membership course, join a growth group and lend a hand on one of our ministry teams.
         link: /next-steps/
         link_label: Take your next step
         example: false

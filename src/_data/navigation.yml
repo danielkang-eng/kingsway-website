@@ -6,6 +6,8 @@ items:
     link: /about/
   - label: What we believe
     link: /beliefs/
+  - label: Who is Jesus?
+    link: /jesus/
   - label: Our team
     link: /team/
   - label: Contact us
@@ -28,10 +30,6 @@ items:
     link: /church-life/#growth-groups
   - label: Kids
     link: /church-life/#kids
-  - label: Life together
-    link: /church-life/#life-together
-  - label: Photos
-    link: /church-life/#photos
   - label: Events
     link: /events/
 - label: Take your next step
@@ -39,14 +37,12 @@ items:
   children:
   - label: All next steps
     link: /next-steps/
-  - label: Who is Jesus?
-    link: /jesus/
-  - label: Serve with us
+  - label: Belong
+    link: /next-steps/#belong
+  - label: Growth groups
+    link: /next-steps/#growth-groups
+  - label: Serve on a team
     link: /next-steps/#serve
-  - label: Make Kingsway home
-    link: /next-steps/#membership
-  - label: Need prayer?
-    link: /contact/#prayer-request
 - label: Resources
   link: /resources/
   children:

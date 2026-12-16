@@ -1,5 +1,6 @@
 {#- LOCATION: address, map and parking notes. The address and times come from Site settings.
-    Layout "standard" sits in the page; layout "band" is a full-width dark panel beside a large map. -#}
+    Layout "standard" sits in the page; "wide" puts a big parking map across the page under the text;
+    "band" is a full-width dark panel beside a large map. -#}
 {%- set mapSrc = "https://www.google.com/maps?q=" + (site.address.map_embed_query | urlencode) + "&output=embed" -%}
 {%- if s.layout == "band" %}
 <section class="loc-band"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
@@ -25,6 +26,34 @@
     <a class="embed-stand-in" href="{{ site.address.map_link }}" target="_blank" rel="noopener">{{ icon("pin") }}<span>The Google map appears here on the live site</span></a>
     {%- else %}
     <iframe title="Map to {{ site.address.venue }}" src="{{ mapSrc }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    {%- endif %}
+  </div>
+</section>
+{%- elif s.layout == "wide" %}
+<section class="sec bg-{{ s.background or 'white' }}{% if dark %} on-dark{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap">
+    <div class="loc-wide-top">
+      <div>
+        {{ head(s) }}
+        <p class="address"><strong>{{ site.address.venue }}</strong>{% if site.address.room %}, {{ site.address.room }}{% endif %}<br>{{ site.address.street }}, {{ site.address.suburb }}</p>
+      </div>
+      <div>
+        {%- if s.body %}<div class="prose">{{ s.body | md | safe }}</div>{% endif %}
+        <div class="btns{% if dark %} on-dark{% endif %}"><a class="btn btn-secondary" href="{{ site.address.map_link }}" target="_blank" rel="noopener"><span>Open in Google Maps</span></a></div>
+      </div>
+    </div>
+    {%- if s.image %}
+    <figure class="map-figure map-wide">
+      <a href="{{ s.image }}" target="_blank" rel="noopener" aria-label="Open the parking map full size"><img src="{{ s.image }}" alt="{{ s.image_alt or 'Parking map' }}" loading="lazy"></a>
+      {%- if s.caption %}<figcaption>{{ s.caption }} <span class="map-tap">Tap the map to open it full size.</span></figcaption>{% endif %}
+    </figure>
+    {%- endif %}
+    {%- if s.show_map and not s.image %}
+      {%- if preview %}
+      <a class="embed-stand-in" href="{{ site.address.map_link }}" target="_blank" rel="noopener">{{ icon("pin") }}<span>The Google map appears here on the live site</span></a>
+      {%- else %}
+      <iframe class="map-embed" title="Map to {{ site.address.venue }}" src="{{ mapSrc }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      {%- endif %}
     {%- endif %}
   </div>
 </section>

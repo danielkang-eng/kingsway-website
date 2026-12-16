@@ -83,7 +83,7 @@
   // Contact form
   document.querySelectorAll("[data-contact-form]").forEach((form) => {
     const status = form.querySelector(".form-status");
-    // A link like /contact/#prayer-request picks that topic and jumps to the form
+    // A link like /contact/#growth-groups picks that topic and jumps to the form
     const slug = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const pickTopic = () => {
       const select = form.querySelector("select[name=topic]");

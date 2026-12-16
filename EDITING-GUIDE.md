@@ -121,7 +121,7 @@ Most sections also have **Heading alignment**, to centre the heading.
 - **Hide a page without deleting it:** open the page and turn off **Published**.
 - **Link to part of a page:** give a section a **Section link name** (for example `kids`), then link to `/visit/#kids`.
 - **Change the photos in a gallery:** open the Photo gallery section, then add, remove or drag photos. Pick photos of people doing things together, so newcomers can picture themselves here.
-- **Link straight to a contact form topic:** add the topic after a `#`, in lower case with dashes. For example `/contact/#prayer-request` opens the form with "Prayer request" already chosen.
+- **Link straight to a contact form topic:** add the topic after a `#`, in lower case with dashes. For example `/contact/#kids-program` opens the form with "Kids program" already chosen.
 
 ### Links
 
@@ -171,7 +171,7 @@ The website is written for someone who has never been to Kingsway, and may never
 - **Answer their questions.** Headings can be the questions a newcomer has: "Bringing the kids?", "Can I come on my own?", "Where do I park?"
 - **Explain church words.** If you use a word like "Reformed", "Gospel" or "growth group", say what it means in plain words, or use a simpler word.
 - **Give the practical details.** Times, places, parking and what happens next help people feel at ease.
-- **Make buttons specific.** "Plan your visit" and "Send a prayer request" work better than "Click here" or "Learn more".
+- **Make buttons specific.** "Plan your visit" and "Ask about Belong" work better than "Click here" or "Learn more".
 - **Be warm, not salesy.** Invite people. Don't pressure them.
 
 ---
@@ -179,11 +179,11 @@ The website is written for someone who has never been to Kingsway, and may never
 ## Before launch: please check
 
 - **Example events:** the three events are examples (they show an "Example" tag). Delete them or replace them with real ones.
-- **Church life page** (this replaced the Ministries page, and `/ministries/` now goes there): the Young adults, Youth and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them. Check the Growth groups and Life together wording, and add when and where groups meet if you'd like.
-- **Take your next step page:** check the five steps and the **Make Kingsway home** (membership) wording, so they match how you actually welcome people into membership.
+- **Church life page** (this replaced the Ministries page, and `/ministries/` now goes there): the Young adults, Youth and Welcome team cards are examples. Write the real details and turn off **Show an "Example" tag**, or delete them.
+- **Take your next step page:** the steps are Sundays, then **Belong** (the membership course, after about six months), growth groups (four terms a year) and serving on a ministry team. Add Belong dates or more detail about the teams when you have them.
 - **Resources page:** the three reading cards are examples. Add a reading plan and book recommendations, or delete the section.
-- **New contact form topics:** "Growth groups", "Serving on a team" and "Becoming a member" were added so the next step buttons open the right topic. Make sure someone follows up on each.
-- **New wording to approve:** the wording across the site has been rewritten to be warmer and easier for newcomers, using the facts from the current site. The pastors should read it through, especially the **Who is Jesus?** page, **What kind of church are we?** on the About page, the descriptions under **Love the King** and **Live His Way**, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page, the **How can we pray for you?** band, and the two **next step** cards. The Statement of Beliefs and the pastors' bios are unchanged. If you start an Explore or membership course, point the next step cards at it.
+- **Contact form topics:** "Growth groups", "Serving on a team" and "Belong (membership course)" open from the next step buttons. Make sure someone follows up on each. (Prayer requests were taken off the site.)
+- **New wording to approve:** the wording across the site has been rewritten to be warmer and easier for newcomers, using the facts from the current site. The pastors should read it through, especially the **Who is Jesus?** page, **What kind of church are we?** on the About page, the descriptions under **Love the King** and **Live His Way**, the **Good to know** questions and **Your first Sunday, step by step** on the Sundays page, and the two **next step** cards. The Statement of Beliefs and the pastors' bios are unchanged. If you start an Explore or membership course, point the next step cards at it.
 - **Podcast links:** the Spotify and Apple Podcasts links currently open a search for "Kingsway Evangelical Church". Replace them with your show's direct links in Settings > Site settings, and on the Home and Sermons pages.
 - **Phone number:** add one in Site settings if you'd like it shown.
 - **Contact form:** set up Formspree (Part 1, step 5).
