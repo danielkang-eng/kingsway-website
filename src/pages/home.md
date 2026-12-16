@@ -14,7 +14,6 @@ sections:
       We're a church family in Ermington of young adults, families and kids,
       learning to follow Jesus together. Whoever you are and wherever you're at,
       you're welcome here.
-    image: /images/church-family.jpg
     image_alt: >-
       The Kingsway church family gathered for a photo on the grass under the
       trees
