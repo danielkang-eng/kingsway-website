@@ -3,7 +3,7 @@ title: Care and support
 slug: care
 description: How Kingsway cares for people through hard times, and where to find help.
 published: false
-placeholder: true
+placeholder: false
 sections:
   - style: plain
     size: tall
