@@ -1,21 +1,19 @@
 ---
 title: Home
 slug: home
-description: Kingsway is a Bible-teaching church family that meets in Ermington, Sydney. Join us Sundays at 10am at Ermington West Public School, or watch online.
+description: >-
+  Kingsway is a Bible-teaching church family that meets in Ermington, Sydney.
+  Join us Sundays at 10am at Ermington West Public School, or watch online.
 published: true
 sections:
   - style: strip
-    label: Kingsway Evangelical Church · Ermington
+    size: tall
+    label: Kingsway Evangelical Church · Sydney
     heading: Love the King. Live His Way.
-    text: We're a church family in Ermington of young adults, families and kids, learning to follow Jesus together. Whoever you are and wherever you're at, you're welcome here.
-    buttons:
-      - label: Join us Sunday
-        link: /visit/
-        style: primary
-      - label: Watch online
-        link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
-        style: secondary
-    background: sand
+    text: >-
+      We're a church family in Ermington of young adults, families and kids,
+      learning to follow Jesus together. Whoever you are and wherever you're at,
+      you're welcome here.
     photos:
       - image: /images/home-strip/01-before-church.jpg
         alt: People turning in their seats to chat and laugh before church
@@ -77,10 +75,16 @@ sections:
       - image: /images/home-strip/20-standing-to-sing.jpg
         alt: The church standing together in the hall
         position: center 60%
+    buttons:
+      - label: Join us Sunday
+        link: /visit/
+        style: primary
+      - label: Watch online
+        link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
+        style: secondary
+    background: sand
     type: hero
-  - type: service_times
-    background: white
-    items:
+  - items:
       - icon: kids
         title: Kids program
         text: During the service. Check in at the Main Hall desk.
@@ -91,39 +95,50 @@ sections:
         text: Live on YouTube every Sunday at 10am.
         link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
         link_label: Watch live
+    background: white
+    type: service_times
   - label: New here?
     heading: Start here
     align: center
-    columns: '3'
+    columns: "3"
     style: plain
     items:
       - title: First time visiting?
-        text: Find out what happens on a Sunday, where to park and what to expect when you arrive.
+        text: >-
+          Find out what happens on a Sunday, where to park and what to expect
+          when you arrive.
+        icon: walk
         link: /visit/
         link_label: Plan your visit
         example: false
-        icon: walk
       - title: Curious about Jesus?
-        text: Jesus is at the heart of everything we do. Find out who he is and why he matters.
+        text: >-
+          Jesus is at the heart of everything we do. Find out who he is and why
+          he matters.
+        icon: book
         link: /jesus/
         link_label: Start exploring
         example: false
-        icon: book
       - title: Bringing the kids?
-        text: Kids have their own program every Sunday, where they learn about God in a fun, safe place.
+        text: >-
+          Kids have their own program every Sunday, where they learn about God
+          in a fun, safe place.
+        icon: kids
         link: /church-life/#kids
         link_label: About kids
         example: false
-        icon: kids
     background: paper
     type: cards
-  - type: text
-    label: Who we are
+  - label: Who we are
     heading: A church family you can call home
-    body: |-
-      Kingsway is a church family of young adults, families and children in Ermington. We meet every Sunday to sing, pray and hear from God's word, the Bible.
+    body: >-
+      Kingsway is a church family of young adults, families and children in
+      Ermington. We meet every Sunday to sing, pray and hear from God's word,
+      the Bible.
 
-      Maybe you're new to church and curious about Jesus. Maybe you're looking for a church to call home. Either way, we'd love you to join us.
+
+      Maybe you're new to church and curious about Jesus. Maybe you're looking
+      for a church to call home. Either way, we'd love you to join us.
     buttons:
       - label: Get to know us
         link: /about/
@@ -131,13 +146,16 @@ sections:
     align: left
     width: normal
     background: white
+    type: text
   - label: Our vision
     text: To see the Gospel revive our generation and beyond.
     background: slate
     type: statement
   - label: Missed a Sunday?
     heading: Catch up on a recent service
-    intro: Watch one of our recent services here, or listen to the talks as a podcast.
+    intro: >-
+      Watch one of our recent services here, or listen to the talks as a
+      podcast.
     align: center
     url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/videos
     buttons:
@@ -192,16 +210,20 @@ sections:
   - label: Your next step
     heading: Wherever you're at, there's a next step
     align: left
-    columns: '2'
+    columns: "2"
     style: plain
     items:
       - title: Exploring faith?
-        text: Curious, unsure or just starting out? You're welcome to ask questions and take your time. We'd love to help you find out more about Jesus.
+        text: >-
+          Curious, unsure or just starting out? You're welcome to ask questions
+          and take your time. We'd love to help you find out more about Jesus.
         link: /jesus/
         link_label: Start exploring
         example: false
       - title: Looking for a church home?
-        text: Been coming for about six months? Try Belong, our membership course, join a growth group and lend a hand on one of our ministry teams.
+        text: >-
+          Been coming for about six months? Try Belong, our membership course,
+          join a growth group and lend a hand on one of our ministry teams.
         link: /next-steps/
         link_label: Take your next step
         example: false
