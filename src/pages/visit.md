@@ -5,6 +5,7 @@ description: >-
   Coming to Kingsway for the first time? Here's what to expect on a Sunday,
   where we meet, where to park and what's on for kids.
 published: true
+placeholder: false
 sections:
   - style: split
     size: tall
@@ -109,7 +110,7 @@ sections:
       - image: /images/img-4472tbtoli.jpg
         alt: The church standing to sing
         caption: Sing together
-      - image: /images/img-4303.jpg
+      - image: /images/img-6029.jpg
         alt: A talk from the stage, with the Kingsway banner behind
         caption: Hear from the Bible
       - image: /images/img-4474.jpg
