@@ -72,8 +72,8 @@ sections:
         text: Lend a helping hand on one of our ministry teams, like welcoming people on a Sunday.
         image: /images/img-4423.jpg
         image_alt: Two volunteers smiling at the welcome desk
-        link: /serve/
-        link_label: Find a team
+        link: /contact/#serving-on-a-team
+        link_label: Get involved
         example: false
         anchor: serve
     background: mist

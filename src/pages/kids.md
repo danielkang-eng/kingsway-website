@@ -28,23 +28,23 @@ sections:
     background: white
   - type: cards
     label: Groups
-    heading: Kids groups
-    columns: '3'
+    heading: Kids and youth groups
+    columns: '4'
     style: plain
     background: paper
     items:
+      - icon: heart
+        title: Kings Kubs
+        text: Ages 2 to 5 or 6, before starting school. Children aged 2 to 3 need a parent with them until they can join in on their own.
       - icon: kids
-        title: Toddlers and preschool
-        text: Write the ages for this group and what happens on a Sunday.
-        example: true
-      - icon: book
-        title: Primary school
-        text: Write the ages for this group and what happens on a Sunday.
-        example: true
+        title: Kings Kids
+        text: Kindergarten to Year 2.
       - icon: users
-        title: Youth
-        text: Write who youth group is for, when it meets and who to contact.
-        example: true
+        title: Kings Krew
+        text: Years 3 to 6.
+      - icon: book
+        title: High School Bible study
+        text: A Bible study for high school students.
   - type: cards
     label: Keeping kids safe
     heading: Safe ministry

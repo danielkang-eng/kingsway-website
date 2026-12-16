@@ -30,16 +30,8 @@ items:
     link: /events/
   - label: Growth groups
     link: /growth-groups/
-  - label: Discipleship triplets
-    link: /triplets/
   - label: Kids
     link: /kids/
-  - label: Serving one another
-    link: /serve/
-  - label: Baptism
-    link: /baptism/
-  - label: Care and support
-    link: /care/
 - label: Take your next step
   link: /next-steps/
   children:
@@ -50,7 +42,7 @@ items:
   - label: Growth groups
     link: /growth-groups/
   - label: Serve on a team
-    link: /serve/
+    link: /next-steps/#serve
 - label: Resources
   link: /resources/
   children:
