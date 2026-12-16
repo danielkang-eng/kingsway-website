@@ -1,10 +1,12 @@
 {#- HERO: style = photo (full-width photo), split (text beside an arched photo) or plain (colour band).
     A full-width photo banner can also play a silent looping video over the photo (field "video"). -#}
-{%- set style = s.style or ("photo" if s.image else "plain") -%}
-{%- if style == "photo" and s.image %}
-{%- set heroVideo = s.video if (s.video and not preview) else "" %}
+{%- set heroVideo = s.video if (s.video and not preview) else "" -%}
+{%- set style = s.style or ("photo" if (s.image or heroVideo) else "plain") -%}
+{%- if style == "photo" and (s.image or heroVideo) %}
 <section class="hero hero-photo{% if s.size == 'short' %} hero-short{% elif s.size == 'full' %} hero-full{% endif %}{% if heroVideo %} has-video{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  {%- if s.image %}
   <img class="hero-bg" src="{{ s.image }}" alt="{{ s.image_alt or '' }}" style="object-position: {{ s.image_position or 'center' }}" fetchpriority="high">
+  {%- endif %}
   {%- if heroVideo %}
   {#- Silent background video. It only loads and plays when site.js says motion is welcome. -#}
   <video class="hero-bg hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" style="object-position: {{ s.video_position or 'center' }}"{% if s.video_loop_end %} data-loop-end="{{ s.video_loop_end }}"{% endif %}><source src="{{ heroVideo }}"></video>
