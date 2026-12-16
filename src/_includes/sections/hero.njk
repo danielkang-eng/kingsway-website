@@ -1,4 +1,5 @@
-{#- HERO: style = photo (full-width photo), split (text beside an arched photo) or plain (colour band).
+{#- HERO: style = photo (full-width photo), strip (words above a slowly moving strip of photos),
+    split (text beside an arched photo) or plain (colour band).
     A full-width photo banner can also play a silent looping video over the photo (field "video"). -#}
 {%- set heroVideo = s.video if (s.video and not preview) else "" -%}
 {%- set style = s.style or ("photo" if (s.image or heroVideo) else "plain") -%}
@@ -31,6 +32,32 @@
   {%- endif %}
 </section>
 {%- if s.size == 'full' %}<span id="after-banner"></span>{% endif %}
+{%- elif style == "strip" and s.photos and s.photos.length %}
+{#- Moving strip: the photos are listed twice so the strip can loop without a seam.
+    Card shapes repeat every 5 photos: wide, tall arch, wide, square, tall arch. -#}
+<section class="hero hero-strip bg-{{ s.background or 'sand' }}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
+  <div class="wrap hero-strip-copy">
+    {%- if s.label %}<p class="label">{{ s.label }}</p>{% endif %}
+    <h1>{{ s.heading | default(title) }}</h1>
+    {%- if s.text %}<div class="lede">{{ s.text | md | safe }}</div>{% endif %}
+    {{ buttons(s.buttons, "center-btns") }}
+  </div>
+  <div class="strip" role="group" aria-label="Photos of church life at Kingsway" style="--strip-dur: {{ (s.photos.length * 5.5) | round }}s">
+    <div class="strip-track">
+      {%- for round in [0, 1] %}
+      {%- for p in s.photos %}
+      <figure class="strip-card strip-shape-{{ loop.index0 % 5 }}"{% if round == 1 %} aria-hidden="true"{% endif %}>
+        <img src="{{ p.image }}" alt="{{ (p.alt or '') if round == 0 else '' }}"{% if round == 1 or loop.index > 6 %} loading="lazy"{% endif %} decoding="async" style="object-position: {{ p.position or 'center' }}">
+      </figure>
+      {%- endfor %}
+      {%- endfor %}
+    </div>
+  </div>
+  <button class="strip-toggle" type="button">
+    <span class="show-pause">{{ icon("pause") }}<span class="sr-only">Pause the moving photos</span></span>
+    <span class="show-play">{{ icon("play") }}<span class="sr-only">Play the moving photos</span></span>
+  </button>
+</section>
 {%- elif style == "split" %}
 <section class="hero hero-split bg-{{ s.background or 'mist' }}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}>
   <div class="wrap hero-split-grid">

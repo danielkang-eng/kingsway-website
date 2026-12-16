@@ -9,6 +9,9 @@ export default {
       const slug = String(data.slug || data.page.fileSlug).replace(/^\/+|\/+$/g, "");
       return slug === "home" || slug === "" ? "/" : `/${slug}/`;
     },
-    hero_image: (data) => (data.sections || []).find((s) => s.type === "hero" && s.image)?.image,
+    hero_image: (data) => {
+      const hero = (data.sections || []).find((s) => s.type === "hero" && (s.image || (s.photos && s.photos.length)));
+      return hero ? hero.image || hero.photos[0].image : undefined;
+    },
   },
 };

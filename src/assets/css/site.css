@@ -597,3 +597,30 @@ a.link-arrow:hover .icon, .card:hover .link-arrow .icon { transform: translateX(
   .nav-link::after { left: 8px; right: 8px; }
   .nav-cta { padding-inline: 14px; }
 }
+
+/* Moving strip of photos (banner style "strip"), inspired by Crossroads Canberra */
+.hero-strip { position: relative; padding: clamp(40px, 5vw, 64px) 0 clamp(36px, 4vw, 56px); overflow: hidden; }
+.hero-strip-copy { text-align: center; max-width: 960px; margin-inline: auto; }
+.hero-strip-copy h1 { font-size: clamp(2.5rem, 5.2vw, 4.2rem); line-height: 1.04; }
+.hero-strip-copy .lede { margin-inline: auto; max-width: 640px; }
+.hero-strip-copy .btns { margin-top: 22px; }
+.strip { --strip-h: clamp(220px, min(30vw, 44vh), 420px); margin-top: clamp(28px, 3.5vw, 44px); overflow: hidden; }
+.strip-track { display: flex; width: max-content; animation: strip-scroll var(--strip-dur, 90s) linear infinite; }
+.strip:hover .strip-track, .hero-strip.is-paused .strip-track { animation-play-state: paused; }
+@keyframes strip-scroll { to { transform: translateX(-50%); } }
+.strip-card { flex: none; height: var(--strip-h); margin: 0 clamp(8px, 1vw, 14px) 0 0; border-radius: 22px; overflow: hidden; background: var(--mist); aspect-ratio: 4 / 3; }
+.strip-shape-1, .strip-shape-4 { aspect-ratio: 3 / 4; border-radius: 50% 50% 22px 22px / 37.5% 37.5% 22px 22px; }
+.strip-shape-2 { aspect-ratio: 3 / 2; }
+.strip-shape-3 { aspect-ratio: 1 / 1; }
+.strip-card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.strip-toggle { position: absolute; right: clamp(16px, 3vw, 32px); bottom: clamp(10px, 1.6vw, 18px); z-index: 2; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid rgba(20,32,43,.25); background: rgba(255,255,255,.7); color: var(--slate); cursor: pointer; }
+.strip-toggle:hover { background: #fff; }
+.strip-toggle:focus-visible { outline: 2px solid var(--slate); outline-offset: 3px; }
+.strip-toggle .icon { width: 20px; height: 20px; display: block; }
+.strip-toggle .show-play, .hero-strip.is-paused .strip-toggle .show-pause { display: none; }
+.hero-strip.is-paused .strip-toggle .show-play { display: block; }
+@media (prefers-reduced-motion: reduce) {
+  .strip { overflow-x: auto; }
+  .strip-card[aria-hidden="true"] { display: none; }
+  .strip-toggle { display: none; }
+}

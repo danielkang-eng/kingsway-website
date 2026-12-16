@@ -164,4 +164,9 @@
       });
     }
   });
+  // Moving photo strip: the pause button stops and starts it
+  document.querySelectorAll(".hero-strip").forEach((hero) => {
+    const toggle = hero.querySelector(".strip-toggle");
+    if (toggle) toggle.addEventListener("click", () => hero.classList.toggle("is-paused"));
+  });
 })();

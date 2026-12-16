@@ -1,24 +1,13 @@
 ---
 title: Home
 slug: home
-description: >-
-  Kingsway is a Bible-teaching church family that meets in Ermington, Sydney.
-  Join us Sundays at 10am at Ermington West Public School, or watch online.
+description: Kingsway is a Bible-teaching church family that meets in Ermington, Sydney. Join us Sundays at 10am at Ermington West Public School, or watch online.
 published: true
 sections:
-  - style: photo
-    size: full
+  - style: strip
     label: Kingsway Evangelical Church · Ermington
     heading: Love the King. Live His Way.
-    text: >-
-      We're a church family in Ermington of young adults, families and kids,
-      learning to follow Jesus together. Whoever you are and wherever you're at,
-      you're welcome here.
-    image: /images/kingsway-photo-montage-start.jpg
-    image_alt: People smiling and chatting in their seats in the school hall
-    image_position: center
-    video: /images/kingsway-photo-montage.mp4
-    video_loop_end: 25.1
+    text: We're a church family in Ermington of young adults, families and kids, learning to follow Jesus together. Whoever you are and wherever you're at, you're welcome here.
     buttons:
       - label: Join us Sunday
         link: /visit/
@@ -26,100 +15,129 @@ sections:
       - label: Watch online
         link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
         style: secondary
+    background: sand
+    photos:
+      - image: /images/home-strip/01-before-church.jpg
+        alt: People turning in their seats to chat and laugh before church
+        position: center 70%
+      - image: /images/home-strip/02-welcome-team.jpg
+        alt: Two smiling volunteers at the welcome desk
+        position: center 60%
+      - image: /images/home-strip/03-singing.jpg
+        alt: The church standing to sing on a Sunday
+        position: center 60%
+      - image: /images/home-strip/04-lunch-selfie.jpg
+        alt: Friends and a little girl sharing lunch
+        position: center 35%
+      - image: /images/home-strip/05-kids-class.jpg
+        alt: Kids round the tables with their teacher
+        position: center 60%
+      - image: /images/home-strip/06-sunday-talk.jpg
+        alt: A talk from the stage, with the Kingsway banner behind
+        position: 70% center
+      - image: /images/home-strip/07-welcome-desk.jpg
+        alt: The welcome desk and Kingsway banner in the school hall foyer
+        position: center 65%
+      - image: /images/home-strip/08-growth-group.jpg
+        alt: A growth group talking in a lounge room
+        position: center
+      - image: /images/home-strip/09-kids-songs.jpg
+        alt: Kids and leaders doing the actions to a song
+        position: 25% 60%
+      - image: /images/home-strip/10-barbecue.jpg
+        alt: Sausages sizzling on the barbecue
+        position: 60% center
+      - image: /images/home-strip/11-church-outdoors.jpg
+        alt: The church family gathered on outdoor grass steps
+        position: center 60%
+      - image: /images/home-strip/12-day-out.jpg
+        alt: A group of men outdoors on a sunny day
+        position: center
+      - image: /images/home-strip/13-lunch-outside.jpg
+        alt: People sharing lunch at outdoor tables
+        position: center 60%
+      - image: /images/home-strip/14-dinner-at-home.jpg
+        alt: Friends laughing round a dinner table at home
+        position: center
+      - image: /images/home-strip/15-full-hall.jpg
+        alt: A full hall listening to a Bible talk
+        position: 60% 60%
+      - image: /images/home-strip/16-church-family.jpg
+        alt: The church family waving together in a hall
+        position: center 75%
+      - image: /images/home-strip/17-talking-it-over.jpg
+        alt: A group sitting in a circle, talking
+        position: 30% 60%
+      - image: /images/home-strip/18-on-the-court.jpg
+        alt: The church family together on a sports court
+        position: center 65%
+      - image: /images/home-strip/19-shared-table.jpg
+        alt: A long table of food ready to share
+        position: center
+      - image: /images/home-strip/20-standing-to-sing.jpg
+        alt: The church standing together in the hall
+        position: center 60%
     type: hero
-  - items:
-      - use_service_time: true
-        text: Kids have their own program during the service.
-        image: /images/img-6029.jpg
-        image_alt: The church standing to sing on a Sunday morning
-        link: /visit/
-        link_label: Plan your visit
-      - use_service_time: false
+  - type: service_times
+    background: white
+    items:
+      - icon: kids
+        title: Kids program
+        text: During the service. Check in at the Main Hall desk.
+        link: /visit/#kids
+        link_label: How it works
+      - icon: play
         title: Watch online
-        subtitle: Live on YouTube
-        text: Join us from home, every Sunday at 10am.
-        image: /images/img-4303.jpg
-        image_alt: >-
-          A Sunday talk in the school hall, with the Kingsway banner on the
-          stage
+        text: Live on YouTube every Sunday at 10am.
         link: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/live
         link_label: Watch live
-    height: normal
-    background: white
-    type: tiles
   - label: New here?
     heading: Start here
     align: center
-    columns: "3"
-    style: overlay
+    columns: '3'
+    style: plain
     items:
       - title: First time visiting?
-        text: >-
-          Find out what happens on a Sunday, where to park and what to expect
-          when you arrive.
-        image: /images/img-4423.jpg
-        image_alt: Two smiling volunteers at the Kingsway welcome desk
+        text: Find out what happens on a Sunday, where to park and what to expect when you arrive.
         link: /visit/
         link_label: Plan your visit
         example: false
+        icon: walk
       - title: Curious about Jesus?
-        text: >-
-          Jesus is at the heart of everything we do. Find out who he is and why
-          he matters.
-        image: /images/img-0859.jpg
-        image_alt: A full hall listening to a Bible talk
+        text: Jesus is at the heart of everything we do. Find out who he is and why he matters.
         link: /jesus/
         link_label: Start exploring
         example: false
+        icon: book
       - title: Bringing the kids?
-        text: >-
-          Kids have their own program every Sunday, where they learn about God
-          in a fun, safe place.
-        image: /images/img-9284.jpg
-        image_alt: Kids round the tables with their teacher
+        text: Kids have their own program every Sunday, where they learn about God in a fun, safe place.
         link: /church-life/#kids
         link_label: About kids
         example: false
-    background: white
+        icon: kids
+    background: paper
     type: cards
-  - label: Who we are
+  - type: text
+    label: Who we are
     heading: A church family you can call home
-    body: >-
-      Kingsway is a church family of young adults, families and children in
-      Ermington. We meet every Sunday to sing, pray and hear from God's word,
-      the Bible.
+    body: |-
+      Kingsway is a church family of young adults, families and children in Ermington. We meet every Sunday to sing, pray and hear from God's word, the Bible.
 
-
-      Maybe you're new to church and curious about Jesus. Maybe you're looking
-      for a church to call home. Either way, we'd love you to join us.
+      Maybe you're new to church and curious about Jesus. Maybe you're looking for a church to call home. Either way, we'd love you to join us.
     buttons:
       - label: Get to know us
         link: /about/
         style: secondary
-    photos:
-      - image: /images/img-4442.jpg
-        alt: People chatting in their seats before church
-        position: center 70%
-      - image: /images/c6b02547-6125-406c-b371-c5f3d818784a.jpg
-        alt: Friends and a little girl sharing lunch
-        position: center 35%
-      - image: /images/img-4507.jpg
-        alt: A growth group talking in a lounge room
-      - image: /images/img-4308.jpg
-        alt: The church family gathered on outdoor grass steps
-        position: center 60%
-    image_side: right
-    background: paper
-    type: window
+    align: left
+    width: normal
+    background: white
   - label: Our vision
     text: To see the Gospel revive our generation and beyond.
     background: slate
     type: statement
   - label: Missed a Sunday?
     heading: Catch up on a recent service
-    intro: >-
-      Watch one of our recent services here, or listen to the talks as a
-      podcast.
+    intro: Watch one of our recent services here, or listen to the talks as a podcast.
     align: center
     url: https://www.youtube.com/channel/UCNRIHn8FcgS6P8qbVNM537g/videos
     buttons:
@@ -128,37 +146,6 @@ sections:
         style: primary
     background: slate
     type: video
-  - label: Church life
-    heading: A glimpse of life at Kingsway
-    intro: >-
-      Sundays, growth groups, shared meals and days out. This is what life
-      together looks like.
-    align: center
-    layout: mosaic
-    photos:
-      - image: /images/48d48d60-8d71-4e33-9f7e-d50a0cb41d10.jpg
-        alt: The church family waving together in a hall
-        position: center 70%
-      - image: /images/58cefbdf-f375-4d86-ad8c-f6e0fa695ed3.jpg
-        alt: Kids and leaders doing the actions to a song
-      - image: /images/img-5436.jpg
-        alt: A group sitting in a circle, talking
-      - image: /images/img-5645.jpg
-        alt: People sharing lunch at outdoor tables
-      - image: /images/58f4ca2f-9b85-46c6-b643-4e9d251868fa.jpg
-        alt: A group of men outdoors on a sunny day
-      - image: /images/img-4474.jpg
-        alt: People lining up for lunch in the hall
-        position: center 65%
-      - image: /images/b57c860b-ac26-4d0f-ae68-b24824f24b7f.jpg
-        alt: The church family together on a sports court
-        position: center 65%
-    buttons:
-      - label: Explore church life
-        link: /church-life/
-        style: primary
-    background: paper
-    type: gallery
   - label: Keep exploring
     heading: Where would you like to start?
     layout: grid
@@ -204,9 +191,7 @@ sections:
     type: events
   - label: Prayer
     heading: How can we pray for you?
-    text: >-
-      Whatever you're facing, you don't have to face it alone. Let us know how
-      we can pray for you.
+    text: Whatever you're facing, you don't have to face it alone. Let us know how we can pray for you.
     buttons:
       - label: Send a prayer request
         link: /contact/#prayer-request
@@ -216,20 +201,16 @@ sections:
   - label: Your next step
     heading: Wherever you're at, there's a next step
     align: left
-    columns: "2"
+    columns: '2'
     style: plain
     items:
       - title: Exploring faith?
-        text: >-
-          Curious, unsure or just starting out? You're welcome to ask questions
-          and take your time. We'd love to help you find out more about Jesus.
+        text: Curious, unsure or just starting out? You're welcome to ask questions and take your time. We'd love to help you find out more about Jesus.
         link: /jesus/
         link_label: Start exploring
         example: false
       - title: Looking for a church home?
-        text: >-
-          We'd love to help you get to know Kingsway and find your place here. A
-          great first step is a chat with one of our pastors.
+        text: We'd love to help you get to know Kingsway and find your place here. A great first step is a chat with one of our pastors.
         link: /next-steps/
         link_label: Take your next step
         example: false

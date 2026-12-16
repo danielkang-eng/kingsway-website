@@ -123,6 +123,7 @@ components:
         options:
           values:
             - { value: photo, label: Full-width photo }
+            - { value: strip, label: Words above a moving strip of photos }
             - { value: split, label: Text beside an arched photo }
             - { value: plain, label: Colour band, no photo }
       - name: size
@@ -140,6 +141,15 @@ components:
       - { name: image, type: image, label: Photo }
       - { name: image_alt, component: image_alt }
       - { name: image_position, component: image_position }
+      - name: photos
+        type: object
+        list: true
+        label: Moving strip photos
+        description: For the "moving strip of photos" style. Add 10 to 20 photos of people, and drag to reorder. Shapes repeat every 5 photos (wide, tall arch, wide, square, tall arch), so put portrait photos 2nd and 5th in each group of 5. Smaller copies (about 1200 pixels wide) keep the home page fast.
+        fields:
+          - { name: image, type: image, label: Photo }
+          - { name: alt, component: image_alt }
+          - { name: position, component: image_position }
       - name: video
         type: file
         label: Background video (optional)

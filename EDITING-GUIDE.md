@@ -90,7 +90,7 @@ The kinds of section:
 
 | Section | Good for |
 | --- | --- |
-| Banner (top of page) | The first thing on every page. Full-width photo (tall, short or full screen with a scroll-down arrow), text beside an arched photo, or a plain colour band. Over a full-width photo, the menu turns see-through and goes white when you scroll. A full-width photo banner can also play a short silent video over the photo (see **Banner video** below) |
+| Banner (top of page) | The first thing on every page. Full-width photo (tall, short or full screen with a scroll-down arrow), text beside an arched photo, or a plain colour band. Over a full-width photo, the menu turns see-through and goes white when you scroll. A full-width photo banner can also play a short silent video over the photo (see **Banner video** below). **Words above a moving strip of photos** is the home page banner: a slow, endless strip of photos under the heading (see **Home page photo strip** below) |
 | Service times and location | Sunday time and address, read from Site settings, plus extra items like kids or livestream |
 | Text | Headings and paragraphs |
 | Text and photo | Text beside a photo, in an arch (like the logo window) or a rectangle |
@@ -139,9 +139,18 @@ Most sections also have **Heading alignment**, to centre the heading.
 - If a photo crops badly, use **Photo focus point**: `top`, `center` or `center 30%` (smaller numbers show more of the top).
 - Check you have permission to share photos of people, especially children.
 
+### Home page photo strip
+
+The home page banner is a slowly moving strip of photos that shows what Kingsway is like, inspired by Crossroads Canberra.
+
+- **Change the photos:** Pages > Home > the Banner section > **Moving strip photos**. Add, remove or drag photos. 10 to 20 works well.
+- **Shapes:** they repeat every 5 photos: wide, tall arch, wide, square, tall arch. Put portrait photos 2nd and 5th in each group of 5, or use **Photo focus point** to keep faces in view.
+- **Keep it fast:** the strip's photos are smaller copies in the `home-strip` folder in **Photos and files**. When you add a new one, export a copy about 1200 pixels wide first if you can.
+- Visitors can pause it with the button in the corner, and it stays still for anyone whose device is set to reduce motion (they can scroll it sideways instead).
+
 ### Banner video
 
-The home page banner can play a short, silent video of church life over the banner photo, like Grace City and Cross & Crown.
+A full-width photo banner can play a short, silent video of church life over the banner photo, like Grace City and Cross & Crown. (The home page now uses the photo strip instead, but the montage video is still in **Photos and files** if you want it back, or for social media.)
 
 1. Upload the video (an MP4) in **Photos and files**. Keep it short (20 to 30 seconds) and under about 10 MB.
 2. Open Pages > Home > the Banner section, and choose it under **Background video**.
