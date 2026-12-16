@@ -145,7 +145,7 @@ The home page banner can play a short, silent video of church life over the bann
 
 1. Upload the video (an MP4) in **Photos and files**. Keep it short (20 to 30 seconds) and under about 10 MB.
 2. Open Pages > Home > the Banner section, and choose it under **Background video**.
-3. If the video ends on a card with words, put the second it starts in **Loop the video before**, so the words don't sit behind the banner heading. For the Kingsway photo montage, that's `24.6`.
+3. If the video ends on a card with words, put the second it starts in **Loop the video before**, so the words don't sit behind the banner heading. For the Kingsway photo montage, that's `25.1`.
 
 The banner photo shows while the video loads, and for anyone whose phone or computer is set to reduce motion or save data. A small pause button appears in the corner of the banner.
 
