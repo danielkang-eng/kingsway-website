@@ -160,6 +160,39 @@ sections:
     background: white
     anchor: parking
     type: location
+  - label: When you arrive
+    heading: What to look for on Sunday
+    intro: >-
+      Look for our flags and banner on Vignes Street. Most people park on the
+      street and walk in through the pedestrian gate. The car park is for
+      parents with prams and people with limited mobility.
+    layout: pairs
+    photos:
+      - image: /images/visit-pedestrian-entrance.jpg
+        alt: >-
+          The school's pedestrian gate, with a Kingsway flag on the footpath
+          and a Kingsway banner on the fence beside the school sign.
+        caption: 'Pedestrian entrance: look for our flag and banner'
+        position: center
+      - image: /images/visit-pedestrian-gate.jpg
+        alt: >-
+          The Kingsway banner on the school fence and a Kingsway flag next to
+          the pedestrian gate.
+        caption: Walk in through the gate beside the banner
+        position: center
+      - image: /images/visit-car-park-gates.jpg
+        alt: >-
+          Open double gates and a driveway into the school car park, with a
+          Kingsway flag at the gate.
+        caption: 'On-site parking: drive in through the open gates'
+        position: center
+      - image: /images/visit-car-park.jpg
+        alt: Cars parked on the grass and along a school building in the car park.
+        caption: Park on the grass or along the building
+        position: center
+    background: paper
+    anchor: arriving
+    type: gallery
   - label: See for yourself
     heading: Wondering what a Sunday looks like?
     intro: >-
@@ -198,7 +231,7 @@ sections:
       - title: Where do I park?
         body: >-
           On the streets around the school. On-site parking is kept for parents
-          with prams and people with limited mobility. See the map above.
+          with prams and people with limited mobility. See the map and photos above.
     open_first: true
     background: paper
     type: accordion

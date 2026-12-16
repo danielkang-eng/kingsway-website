@@ -296,6 +296,7 @@ components:
           values:
             - { value: mosaic, label: Mosaic (one big photo, then smaller and wide ones) }
             - { value: grid, label: Even grid }
+            - { value: pairs, label: Two across (bigger photos) }
       - name: photos
         type: object
         list: true
