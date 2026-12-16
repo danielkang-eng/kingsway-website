@@ -11,7 +11,7 @@
         <div class="card-overlay">
           <div class="card-top">
             {%- if c.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
-            <h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+            <h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | newTab %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
             {%- if c.link %}<span class="card-go" aria-hidden="true">{{ icon("arrow") }}</span>{% endif %}
           </div>
           {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
@@ -23,7 +23,7 @@
         <div class="card-body{% if c.icon %} has-icon{% endif %}">
           {%- if c.icon %}<span class="card-icon">{{ icon(c.icon) }}</span>{% endif %}
           {%- if c.example %}<p class="example-tag">Example: replace or delete</p>{% endif %}
-          {%- if c.title %}<h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>{% endif %}
+          {%- if c.title %}<h3>{% if c.link %}<a href="{{ c.link }}"{% if c.link | newTab %} target="_blank" rel="noopener"{% endif %}>{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>{% endif %}
           {%- if c.text %}<div class="card-text">{{ c.text | md | safe }}</div>{% endif %}
           {%- if c.link %}<span class="link-arrow" aria-hidden="true">{{ c.link_label or "Find out more" }} {{ icon("arrow") }}</span>{% endif %}
         </div>

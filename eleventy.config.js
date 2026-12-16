@@ -50,6 +50,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDay", isoDay);
 
   // Links: is this an outside link?
+  // Links that should open in a new tab: other websites and documents such as PDFs
+  eleventyConfig.addFilter("newTab", (href) => /^(https?:)?\/\//.test(String(href || "")) || /\.pdf($|[?#])/i.test(String(href || "")));
   eleventyConfig.addFilter("isExternal", (href) => /^(https?:)?\/\//.test(String(href || "")) || /^(mailto|tel):/.test(String(href || "")));
 
   // YouTube link -> privacy-friendly embed address
