@@ -45,23 +45,6 @@ sections:
       - icon: book
         title: High School Bible study
         text: A Bible study for high school students.
-  - type: cards
-    label: Keeping kids safe
-    heading: Safe ministry
-    columns: '2'
-    style: plain
-    background: white
-    items:
-      - icon: check
-        title: Our leaders
-        text: Write how kids leaders are chosen, trained and checked, for example Working with Children Checks.
-        example: true
-      - icon: book
-        title: Safe Ministry Policy
-        text: Write a line about your policy, and link to it on the Policies page.
-        link: /policies/
-        link_label: See our policies
-        example: true
   - type: cta
     heading: Bringing the kids this Sunday?
     text: We'd love to meet you. Let us know you're coming, or ask us anything.

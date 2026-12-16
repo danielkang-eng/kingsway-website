@@ -12,4 +12,3 @@ signup_label: Register
 example: false
 published: true
 ---
-This is an example event, so you can see how events look. Replace it with a real event, or delete it.

@@ -37,14 +37,6 @@ sections:
         text: 'Steps towards Gospel reconciliation: how church members can work through conflict with one another, following the pattern Jesus gives in Matthew 18.'
         link: /images/policies/conflict-management-procedure.pdf
         link_label: Read the procedure (PDF)
-      - icon: kids
-        title: Safe Ministry Policy
-        text: 'How we keep children and vulnerable people safe. Add a link to the document: upload it in Photos and files, or paste a Google Drive link.'
-        example: true
-      - icon: heart
-        title: Family Violence Policy
-        text: 'How we respond to family violence and support people affected by it. Add a link to the document: upload it in Photos and files, or paste a Google Drive link.'
-        example: true
   - type: cta
     heading: Questions about our policies?
     text: If you have a question about any of these documents, or a concern you'd like to raise, please get in touch.

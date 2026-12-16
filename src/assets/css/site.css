@@ -215,6 +215,7 @@ a.link-arrow:hover .icon, .card:hover .link-arrow .icon { transform: translateX(
 .split-details { align-items: start; }
 .split-location { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; }
 .split-event { grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr); align-items: start; }
+.wrap.event-solo { max-width: 660px; }
 @media (min-width: 901px) { .split-accordion .split-text, .split-links .split-text { position: sticky; top: calc(var(--header-h) + 32px); } }
 @media (max-width: 900px) {
   .split, .split-window, .split-accordion, .split-links, .split-form, .split-location, .split-event { grid-template-columns: 1fr; }

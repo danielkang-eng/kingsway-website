@@ -12,11 +12,14 @@ layout: layouts/base.njk
   </div>
 </section>
 <section class="sec bg-white">
-  <div class="wrap split split-event">
+  {%- set hasBody = image or (content | striptags | trim) %}
+  <div class="wrap {{ 'split split-event' if hasBody else 'event-solo' }}">
+    {%- if hasBody %}
     <div class="split-text">
       {%- if image %}<figure class="split-media shape-rounded event-hero-img"><img src="{{ image }}" alt="{{ image_alt or '' }}"></figure>{% endif %}
       <div class="prose">{{ content | safe }}</div>
     </div>
+    {%- endif %}
     <aside class="detail-card">
       <h3>Details</h3>
       <dl>

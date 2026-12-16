@@ -58,3 +58,5 @@ redirects:
     to: /contact/
   - from: /ministries/
     to: /church-life/
+  - from: /events/womens-high-tea/
+    to: /events/christmas-at-kingsway/
