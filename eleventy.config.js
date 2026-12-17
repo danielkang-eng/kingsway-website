@@ -29,6 +29,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
   eleventyConfig.addPassthroughCopy({ "src/admin": "admin" });
+  eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
+  eleventyConfig.addFilter("compact", (arr) => (arr || []).filter(Boolean));
 
   // Makes every /link work when the site is served from a sub-folder
   // (for example on GitHub Pages before the kec.org.au domain is connected).

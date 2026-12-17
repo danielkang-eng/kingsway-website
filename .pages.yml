@@ -622,6 +622,7 @@ content:
         pattern:
           regex: '^[a-z0-9-]+$'
           message: Use lower case letters, numbers and dashes only
+      - { name: search_title, type: string, label: Title for Google (optional), description: 'Leave empty to use the page title followed by the church name.' }
       - { name: description, type: text, label: Description for Google, description: One or two sentences that appear in search results and when the page is shared. }
       - { name: published, type: boolean, label: Published, default: true, description: Turn off to hide the page from the website without deleting it. }
       - { name: placeholder, type: boolean, label: Show "example page" note, default: false, description: Shows a note under the banner saying the page still has example wording. Turn off once you've written your own. }
@@ -702,6 +703,7 @@ content:
           - { name: description, type: text, label: Description for Google, description: Used on pages that don't have their own description. }
           - { name: url, type: string, label: Website address, description: 'The live address, e.g. https://www.kec.org.au' }
           - { name: share_image, type: image, label: Sharing photo, description: Shown when a page without its own banner photo is shared on social media. }
+          - { name: google_site_verification, type: string, label: Google Search Console code, description: 'Paste only the code from the HTML tag Search Console gives you (the part inside content="...").' }
           - { name: email, type: string, label: Email }
           - { name: phone, type: string, label: Phone, description: Leave empty to hide. }
           - name: address

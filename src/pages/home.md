@@ -1,6 +1,7 @@
 ---
 title: Home
 slug: home
+search_title: Kingsway Evangelical Church | Ermington, Sydney
 description: >-
   Kingsway is a Bible-teaching church family that meets in Ermington, Sydney.
   Join us Sundays at 10am at Ermington West Public School, or watch online.

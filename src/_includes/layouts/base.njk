@@ -1,5 +1,5 @@
 {%- from "partials/icons.njk" import icon -%}
-{%- set pageTitle = (title + " | " + site.name) if (title and page.url != "/") else (site.name + " | " + site.tagline) -%}
+{%- set pageTitle = search_title or ((title + " | " + site.name) if (title and page.url != "/") else (site.name + " | " + site.tagline)) -%}
 {%- set pageDesc = description or site.description -%}
 {%- set shareImage = (hero_image or site.share_image) -%}
 <!DOCTYPE html>
@@ -19,12 +19,35 @@
   <meta property="og:description" content="{{ pageDesc }}">
   <meta property="og:image" content="{{ site.url }}{{ shareImage }}">
   <meta name="theme-color" content="#14202B">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/logo/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/logo/icon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png">
+  {%- if site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification | trim }}">
+  {%- endif %}
   <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Church","name":{{ site.name | dump | safe }},"url":{{ site.url | dump | safe }},"email":{{ site.email | dump | safe }},"address":{"@type":"PostalAddress","streetAddress":{{ (site.address.venue + ", " + site.address.street) | dump | safe }},"addressLocality":"Ermington","addressRegion":"NSW","postalCode":"2115","addressCountry":"AU"}}</script>
+  {%- set church = {
+    "@type": ["Church", "Organization"],
+    "@id": site.url + "/#church",
+    "name": site.name,
+    "alternateName": site.short_name,
+    "url": site.url + "/",
+    "logo": site.url + "/assets/logo/icon-512.png",
+    "image": site.url + site.share_image,
+    "description": site.description,
+    "email": site.email,
+    "address": {"@type": "PostalAddress", "streetAddress": site.address.venue + ", " + site.address.street, "addressLocality": "Ermington", "addressRegion": "NSW", "postalCode": "2115", "addressCountry": "AU"},
+    "sameAs": [site.social.youtube, site.social.instagram, site.social.facebook] | compact
+  } -%}
+  {%- if page.url == "/" %}
+  {%- set website = {"@type": "WebSite", "@id": site.url + "/#website", "name": site.name, "alternateName": [site.short_name, "KEC"], "url": site.url + "/"} %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [website, church]} | dump | safe }}</script>
+  {%- else %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [church]} | dump | safe }}</script>
+  {%- endif %}
 </head>
 {%- set first = sections[0] if (sections and sections.length) else null -%}
 {%- set photoHero = first and first.type == "hero" and (first.style or "photo") == "photo" and first.image -%}
